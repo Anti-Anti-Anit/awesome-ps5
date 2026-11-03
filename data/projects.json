@@ -283,6 +283,7 @@
   {"repo":"Swordpdf/ProsperoEden","cat":"emulator","zh":"Experimental Eden port for PS5","en":"Experimental Eden port for PS5","auto":true},
   {"repo":"desstannsoftware/ps5-pkg-folderizer","cat":"pkg","zh":"PS5 homebrew: converts PS5 and PS4 debug .pkg files into ShadowMountPlus folders or images on the console. Downloads: desstannsoftware.com","en":"PS5 homebrew: converts PS5 and PS4 debug .pkg files into ShadowMountPlus folders or images on the console. Downloads: desstannsoftware.com","auto":true},
   {"repo":"heydemoura/EglantinePS5","cat":"emulator","zh":"VERY experimental Nintendo Switch 2 emulator port for PS5","en":"VERY experimental Nintendo Switch 2 emulator port for PS5","auto":true},
-  {"repo":"Wigglez-sudo/12.xx-linux-loader","cat":"linux","zh":"Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 Phat/Slim/Pro","en":"Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 Phat/Slim/Pro","auto":true}
+  {"repo":"Wigglez-sudo/12.xx-linux-loader","cat":"linux","zh":"Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 Phat/Slim/Pro","en":"Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 Phat/Slim/Pro","auto":true},
+  {"repo":"axxx503/PS5-Ultimate-Home-Console-Guide","cat":"exploit","zh":"A comprehensive PS5 homebrew and emulation guide covering jailbreak setup, USB storage, emulator installation, troubleshooting, and real-world tested solutions.","en":"A comprehensive PS5 homebrew and emulation guide covering jailbreak setup, USB storage, emulator installation, troubleshooting, and real-world tested solutions.","auto":true}
  ]
 }
