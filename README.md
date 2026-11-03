@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-327-brightgreen)
-![Stars](https://img.shields.io/badge/stars-146108-yellow)
+![Stars](https://img.shields.io/badge/stars-146116-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the PlayStation 5 with **more than 30 stars** — jailbreak, homebrew, emulators, packaging tools, Linux, streaming and controller ecosystem.
 
-- **327** projects · **146,108** stars in total
+- **327** projects · **146,116** stars in total
 - Data synced on 2026-11-03 · 13 archived repositories (🪦) · 80 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -36,8 +36,8 @@ Run PS5 titles on PC, or port PS5 executables to other platforms.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,809 | Automatically ports PS5 executables to Linux and Windows |
-| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,542 | PS5 translation layer for Windows, Linux and macOS |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,814 | Automatically ports PS5 executables to Linux and Windows |
+| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,543 | PS5 translation layer for Windows, Linux and macOS |
 | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,520 | Experimental PlayStation 5 emulator |
 | [InoriRus/Kyty](https://github.com/InoriRus/Kyty) | 3,243 | Original PS4 & PS5 emulator project |
 | [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 559 | KytyPS5 fork with merged shader and renderer fixes |
@@ -45,7 +45,7 @@ Run PS5 titles on PC, or port PS5 executables to other platforms.
 | [Force67/prosperity](https://github.com/Force67/prosperity) | 411 | Low-level (LLE) emulation research for PS4 & PS5 |
 | [mpereiraesaa/prospero-win](https://github.com/mpereiraesaa/prospero-win) | 247 | Windows compatibility runtime for native PS5 homebrew |
 | [mattias800/prosper](https://github.com/mattias800/prosper) | 216 | User-space PS5-to-PC compatibility layer |
-| [aarvsn/Ryty](https://github.com/aarvsn/Ryty) | 129 | Porting tool for PS4 & PS5 executables (ELF / SPIR-V) |
+| [aarvsn/Ryty](https://github.com/aarvsn/Ryty) | 130 | Porting tool for PS4 & PS5 executables (ELF / SPIR-V) |
 | [iStark/PS5PCEM](https://github.com/iStark/PS5PCEM) | 79 | Experimental PS5 PC emulator |
 | [mircowuffwuff/sharpdroid](https://github.com/mircowuffwuff/sharpdroid) | 61 | Android shell app that runs SharpEmu |
 | [claimore22/ps5rs](https://github.com/claimore22/ps5rs) 🆕 | 47 | Rust framework for PS5 binary analysis and host-side emulation: SELF/ELF/PRX parsing, NID resolver, import analysis, interactive dashboards and a loader + emulator pipeline with pure-Rust HLE modules |
@@ -360,7 +360,7 @@ Drivers, firmware, adaptive triggers and cross-platform tooling for the PS5 pad.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,008 | Turn a Pico 2 W into a DualSense dongle |
+| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,009 | Turn a Pico 2 W into a DualSense dongle |
 | [Paliverse/DualSenseX](https://github.com/Paliverse/DualSenseX) 🆕 | 1,654 | Connect your DualSense Controller, use Adaptive Triggers, Emulate Xbox 360 or DualShock 4 through USB or Bluetooth on PC |
 | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | 876 | Map gamepads to mouse and keyboard with gyro support |
 | [daidr/dualsense-tester](https://github.com/daidr/dualsense-tester) | 588 | Test DualSense and Edge in the browser |

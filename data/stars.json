@@ -1,13 +1,13 @@
 {
   "boykopovar/AnyPS5": {
-    "stars": 50809,
+    "stars": 50814,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
     "synced": "2026-11-03"
   },
   "KytyPS5/KytyPS5": {
-    "stars": 10542,
+    "stars": 10543,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "PlayStation 5 translation layer for Windows, Linux and macOS",
@@ -63,7 +63,7 @@
     "synced": "2026-11-03"
   },
   "aarvsn/Ryty": {
-    "stars": 129,
+    "stars": 130,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Tool for porting PlayStation 4 & 5 executables to Windows, MacOS and Linux",
@@ -1358,7 +1358,7 @@
     "synced": "2026-11-03"
   },
   "awalol/DS5Dongle": {
-    "stars": 3008,
+    "stars": 3009,
     "archived": false,
     "pushed": "2026-10-28",
     "desc": "Turn your Pico 2 W into a DualSense 5 dongle.",

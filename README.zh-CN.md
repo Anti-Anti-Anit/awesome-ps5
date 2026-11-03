@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-327-brightgreen)
-![Stars](https://img.shields.io/badge/stars-146108-yellow)
+![Stars](https://img.shields.io/badge/stars-146116-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 PlayStation 5 相关项目，覆盖越狱、homebrew、模拟器、游戏包工具、Linux、串流与手柄生态。
 
-- 共 **327** 个项目，合计 **146,108** star
+- 共 **327** 个项目，合计 **146,116** star
 - 数据同步于 2026-11-03，其中 13 个仓库已归档（🪦），80 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -36,8 +36,8 @@
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,809 | 自动把 PS5 可执行文件移植到 Linux / Windows |
-| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,542 | PS5 转译层，支持 Windows / Linux / macOS |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,814 | 自动把 PS5 可执行文件移植到 Linux / Windows |
+| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,543 | PS5 转译层，支持 Windows / Linux / macOS |
 | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,520 | 实验性 PS5 模拟器 |
 | [InoriRus/Kyty](https://github.com/InoriRus/Kyty) | 3,243 | PS4 / PS5 模拟器原版项目 |
 | [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 559 | KytyPS5 分支，合并着色器与渲染修复 |
@@ -45,7 +45,7 @@
 | [Force67/prosperity](https://github.com/Force67/prosperity) | 411 | PS4 / PS5 低层模拟（LLE）研究 |
 | [mpereiraesaa/prospero-win](https://github.com/mpereiraesaa/prospero-win) | 247 | PS5 homebrew 的 Windows 兼容运行时 |
 | [mattias800/prosper](https://github.com/mattias800/prosper) | 216 | 用户态 PS5 → PC 兼容层 |
-| [aarvsn/Ryty](https://github.com/aarvsn/Ryty) | 129 | PS4 / PS5 可执行文件移植工具（ELF / SPIR-V） |
+| [aarvsn/Ryty](https://github.com/aarvsn/Ryty) | 130 | PS4 / PS5 可执行文件移植工具（ELF / SPIR-V） |
 | [iStark/PS5PCEM](https://github.com/iStark/PS5PCEM) | 79 | PS5 PC 模拟器（实验） |
 | [mircowuffwuff/sharpdroid](https://github.com/mircowuffwuff/sharpdroid) | 61 | 在 Android 上运行 SharpEmu 的壳应用 |
 | [claimore22/ps5rs](https://github.com/claimore22/ps5rs) 🆕 | 47 | Rust 写的 PS5 逆向与加载框架：SELF / ELF / PRX 解析、NID 求解、导入分析、交互看板，外加纯 Rust HLE 模块的加载器 + 模拟器流水线 |
@@ -360,7 +360,7 @@ PS5 手柄的驱动、固件、自适应扳机与跨平台工具。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,008 | 把 Pico 2 W 变成 DualSense 无线接收器 |
+| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,009 | 把 Pico 2 W 变成 DualSense 无线接收器 |
 | [Paliverse/DualSenseX](https://github.com/Paliverse/DualSenseX) 🆕 | 1,654 | PC 端连接 DualSense，启用自适应扳机并模拟 Xbox 360 / DualShock 4 手柄 |
 | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | 876 | 用手柄当鼠标键盘，支持 DualSense 体感 |
 | [daidr/dualsense-tester](https://github.com/daidr/dualsense-tester) | 588 | 浏览器里测试 DualSense / Edge |
