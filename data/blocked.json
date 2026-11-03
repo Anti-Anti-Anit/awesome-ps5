@@ -83,6 +83,54 @@
     {
       "repo": "lpfoj/lsx4",
       "why": "宣称「首个可在 Android / iOS 运行的 PS4/PS5 模拟器」，107 天 51★、4 fork、0 issue、292MB 纯二进制，典型引流仓库"
+    },
+    {
+      "repo": "Likely7/Veyra-NRVideo",
+      "why": "Windows 视频增强播放器，标题里的 PS5 只是采集卡用法"
+    },
+    {
+      "repo": "Phoenixx1202/PS5-FPKG-Builder",
+      "why": "仓库只有 README.md，源码在上游 Drakmor / SvenGDK 项目里"
+    },
+    {
+      "repo": "grandpasquarepants/IKEA-Obegransad-Tetris",
+      "why": "IKEA 台灯 + ESP32 的俄罗斯方块，PS5 只是可连的手柄"
+    },
+    {
+      "repo": "Master-s/PS5-PS4Tools",
+      "why": "只有截图与 Release 二进制，无源码，2023 年停更"
+    },
+    {
+      "repo": "hernan0078/MagnusPS5",
+      "why": "描述与 README 全空，单日提交后停更，无从核实"
+    },
+    {
+      "repo": "markupwand/photoshop-layersearch",
+      "why": "Photoshop 的分层搜索插件，PS5 指 Photoshop 5"
+    },
+    {
+      "repo": "romangalaxys10-spec/AnyPS5-OSX",
+      "why": "已收录 boykopovar/AnyPS5 的 macOS 打包再分发，两天停更、话题堆砌"
+    },
+    {
+      "repo": "KytyPS5/kytyps5.github.io",
+      "why": "模拟器官网前端，模拟器本体 KytyPS5/KytyPS5 已收录"
+    },
+    {
+      "repo": "jbreckmckye/nortis",
+      "why": "PlayStation 1 的俄罗斯方块复刻，与 PS5 无关"
+    },
+    {
+      "repo": "TheWizWikii/PS5-PS4-Payload-injector-Pro",
+      "why": "仓库只有 README.md，程序仅以 Release 二进制分发"
+    },
+    {
+      "repo": "soumyadip007/DBJ.jar",
+      "why": "JDBC 数据库驱动，DBJ 与 BD-J 撞名"
+    },
+    {
+      "repo": "xn0tsa/dji-romo-video-control",
+      "why": "DJI Romo 扫地机器人的手柄遥控，与 PS5 无关"
     }
   ]
 }

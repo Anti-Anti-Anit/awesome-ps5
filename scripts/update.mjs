@@ -14,7 +14,7 @@ const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')
 const token = process.env.GITHUB_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
 const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'awesome-ps5' };
 
-const MIN_STARS = 50;
+const MIN_STARS = 30;
 
 async function getRepo(fullName) {
   const res = await fetch(`https://api.github.com/repos/${fullName}`, { headers });
@@ -57,6 +57,11 @@ if (missing.length) {
 
 const enText = JSON.parse(readFileSync(join(dataDir, 'en.json'), 'utf8'));
 for (const p of fetched) p.en = p.en || enText[p.repo] || p.desc || '';
+// 中文开发者的 GitHub 原始描述本身就是中文，直接落进 en 会让英文 README 里冒出中文
+const cnInEn = fetched.filter((p) => /[\u4e00-\u9fff]/.test(p.en ?? '')).map((p) => p.repo);
+if (cnInEn.length) console.error(`⚠️  ${cnInEn.length} 条条目的英文简介夹着中文：\n  ${cnInEn.join('\n  ')}`);
+const autoNoZh = fetched.filter((p) => p.auto && (!p.zh || !/[\u4e00-\u9fff]/.test(p.zh))).map((p) => p.repo);
+if (autoNoZh.length) console.error(`⚠️  ${autoNoZh.length} 条自动收录条目还没有中文简介：\n  ${autoNoZh.join('\n  ')}`);
 const untranslated = fetched.filter((p) => !p.zh || p.zh === p.en).map((p) => p.repo);
 if (untranslated.length) {
   console.error(`⚠️  ${untranslated.length} 条自动收录条目还没有中文简介：\n  ${untranslated.join('\n  ')}`);

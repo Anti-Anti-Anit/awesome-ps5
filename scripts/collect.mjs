@@ -14,7 +14,11 @@ const dryRun = process.argv.includes('--dry-run');
 // --lists-only：只跑策展列表渠道，调试第四条矿脉时用，省掉前面十几分钟的关键词与作者扫描
 const listsOnly = process.argv.includes('--lists-only');
 
-const MIN_STARS = 50;
+const MIN_STARS = 30;
+
+// 门槛只有一个来源。QUERIES 里 65 条检索串各自写死了 stars:>50，只改常量不改它们，
+// 搜索渠道会悄悄比 README 公布的门槛更窄，所以统一按 MIN_STARS 重写数字。
+const withFloor = (q) => q.replace(/stars:>\d+/, `stars:>${MIN_STARS}`);
 const token = process.env.GITHUB_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
 const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'awesome-ps5' };
 
@@ -101,7 +105,9 @@ const NOISE = [
   /\bnews\b|leaks?|release date|early access guide|wallpaper|statue|collector figurine/i,
   /ssl.?kill.?switch|ssl ?pinning|certificate (validation|pinning)|\bcydia\b|jailbreak.*\b(ios|iphone|ipad)\b|\bpalera1n\b/i,
   /tegra ?3\b|nexus ?7|\bouya\b|debric(k|ing) (of |a )?(nexus|tegra|android)/i,
-  /source code is cloned from|clone[d]? (from|of) .{0,30}\b(upstream|original)\b|sync(ed)? every .{0,20}commit|\bre-?upload(ed)?\b/i
+  /source code is cloned from|clone[d]? (from|of) .{0,30}\b(upstream|original)\b|sync(ed)? every .{0,20}commit|\bre-?upload(ed)?\b/i,
+  // 降到 30★ 后冒出来的两个缩写撞名：PS5 = Photoshop 5、DBJ = JDBC
+  /photoshop|\bjdbc\b/i
 ];
 
 // 账号名批量注册的特征：长数字串、-alt 后缀；仓库名里的年份是 SEO 垃圾的常见信号
@@ -181,12 +187,14 @@ const RULES = [
   ['guide', /guide|documentation|tutorial|handbook|wiki|catalog|compatibility list/i]
 ];
 
-// 仓库名是最强的分类信号，先按名称匹配，再用名称+描述+话题兜底
-const classify = (name, hay) => {
+// 仓库名是最强的分类信号，先按名称匹配，再用名称+描述+话题兜底。
+// 都没命中时落到 fallback 分区，而不是把过了全部证据校验的仓库丢掉——
+// 证据成立、只是词表没覆盖，属于白捡的收录，进 apps 等人来挪。
+const classify = (name, hay, fallback = 'apps') => {
   for (const probe of [name, hay]) {
     for (const [cat, re] of RULES) if (re.test(probe)) return cat;
   }
-  return null;
+  return fallback;
 };
 
 // 单个作者在列表里最多占 8 条：一个移植农场就能刷出几十个仓库，会把整个分类淹掉
@@ -204,6 +212,7 @@ const blocked = existsSync(blockedPath) ? JSON.parse(readFileSync(blockedPath, '
 for (const b of blocked) known.add(b.repo.toLowerCase());
 const added = [];
 const skipped = new Set();
+const starDropped = new Set();
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -226,10 +235,14 @@ async function search(url) {
 }
 
 // curated：来自别人维护的策展列表，已经过人工筛选，可以放宽 fork 与「描述必须写 PS5」两条
-const consider = (item, { attested = false, curated = false } = {}) => {
+const consider = (item, { attested = false, curated = false, fallback = 'apps' } = {}) => {
   const name = item.full_name;
-  if (item.stargazers_count <= MIN_STARS) return;
   if (known.has(name.toLowerCase()) || skipped.has(name)) return;
+  // 单独计数：策展渠道一次掏进来几百条链接，绝大多数死在门槛上，不记就看不出差距来自哪里
+  if (item.stargazers_count <= MIN_STARS) {
+    starDropped.add(name);
+    return;
+  }
   const title = `${name} ${item.description ?? ''}`;
   const topics = (item.topics ?? []).join(' ');
   const hay = `${title} ${topics}`;
@@ -252,19 +265,20 @@ const consider = (item, { attested = false, curated = false } = {}) => {
   else if (!PS5.test(title) && !curated && !(attested && TOPIC_PS5.test(topics))) keep('名称与描述未提及 PS5');
   else if (rivals >= 2 && !PS5.test(name)) keep('并列多平台，PS5 只是其一');
   else {
-    const cat = classify(name, hay);
+    const cat = classify(name, hay, fallback);
     const author = name.split('/')[0].toLowerCase();
-    if (!cat) keep('无法分类');
-    else if ((authorShare.get(author) ?? 0) >= MAX_PER_AUTHOR) keep(`作者已占满 ${MAX_PER_AUTHOR} 条`);
+    if ((authorShare.get(author) ?? 0) >= MAX_PER_AUTHOR) keep(`作者已占满 ${MAX_PER_AUTHOR} 条`);
     else {
       known.add(name.toLowerCase());
       authorShare.set(author, (authorShare.get(author) ?? 0) + 1);
-      added.push({ repo: name, cat, zh: item.description, en: item.description, auto: true });
+      // 靠仓库名过闸的条目可能根本没有 description；写成 null 会让摘要与 README 生成一起炸掉
+      added.push({ repo: name, cat, zh: item.description ?? '', en: item.description ?? '', auto: true });
     }
   }
 };
 
-for (const q of listsOnly ? [] : QUERIES) {
+for (const raw of listsOnly ? [] : QUERIES) {
+  const q = withFloor(raw);
   await sleep(2200);
   for (let page = 1; page <= 3; page++) {
     const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&per_page=100&page=${page}&sort=stars&order=desc`;
@@ -284,7 +298,7 @@ for (const q of listsOnly ? [] : QUERIES) {
 // 关键词搜不到的角落（payload、存档工具、逆向笔记）靠扫已知作者的仓库补齐
 for (const author of listsOnly ? [] : AUTHORS) {
   await sleep(2200);
-  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(`user:${author} stars:>50`)}&per_page=100&sort=stars&order=desc`;
+  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(withFloor(`user:${author} stars:>50`))}&per_page=100&sort=stars&order=desc`;
   const json = await search(url);
   if (!json) {
     console.error(`⚠️  列举失败：${author}`);
@@ -361,6 +375,7 @@ for (const src of LIST_SOURCES) {
 }
 
 if (skipped.size) console.log(`跳过 ${skipped.size} 个候选（设 COLLECT_DEBUG=1 查看原因）`);
+if (starDropped.size) console.log(`另有 ${starDropped.size} 个候选未过 star 门槛（> ${MIN_STARS}）`);
 
 if (!added.length) {
   console.log('✅ 没有新项目');
@@ -371,7 +386,7 @@ const byCat = {};
 for (const a of added) byCat[a.cat] = (byCat[a.cat] ?? 0) + 1;
 console.log(`发现 ${added.length} 个新项目：`);
 for (const [cat, n] of Object.entries(byCat)) console.log(`  ${cat}: ${n}`);
-for (const a of added) console.log(`  + [${a.cat}] ${a.repo} (${a.zh.slice(0, 60)})`);
+for (const a of added) console.log(`  + [${a.cat}] ${a.repo} (${(a.zh || '（无描述）').slice(0, 60)})`);
 
 if (dryRun) {
   console.log('（dry-run，未写入 data/projects.json）');

@@ -1,20 +1,20 @@
 {
   "boykopovar/AnyPS5": {
-    "stars": 50784,
+    "stars": 50809,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
     "synced": "2026-11-03"
   },
   "KytyPS5/KytyPS5": {
-    "stars": 10535,
+    "stars": 10542,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "PlayStation 5 translation layer for Windows, Linux and macOS",
     "synced": "2026-11-03"
   },
   "sharpemu/sharpemu": {
-    "stars": 6519,
+    "stars": 6520,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "An experimental PlayStation 5 emulator for Windows and Linux",
@@ -28,7 +28,7 @@
     "synced": "2026-11-03"
   },
   "Jetsku/KytyPS5": {
-    "stars": 558,
+    "stars": 559,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
@@ -65,7 +65,7 @@
   "aarvsn/Ryty": {
     "stars": 129,
     "archived": false,
-    "pushed": "2026-10-31",
+    "pushed": "2026-11-03",
     "desc": "Tool for porting PlayStation 4 & 5 executables to Windows, MacOS and Linux",
     "synced": "2026-11-03"
   },
@@ -86,7 +86,7 @@
   "Swordpdf/PS5SX2": {
     "stars": 1620,
     "archived": false,
-    "pushed": "2026-10-30",
+    "pushed": "2026-11-03",
     "desc": "A port of PCSX2 for PS5",
     "synced": "2026-11-03"
   },
@@ -266,7 +266,7 @@
     "synced": "2026-11-03"
   },
   "ZigZagBoi1/PS5-14.10-Research": {
-    "stars": 428,
+    "stars": 429,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "Open PS5 firmware 14.10 research: Lua userland experiments, syscall and attack-surface analysis. Kernel read/write and a complete exploit are not demonstrated.",
@@ -434,14 +434,14 @@
     "synced": "2026-11-03"
   },
   "itsPLK/ps5-webkit-autoloader": {
-    "stars": 1341,
+    "stars": 1342,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "An automated payload loader for exploited PS5 consoles",
     "synced": "2026-11-03"
   },
   "EchoStretch/kstuff-lite": {
-    "stars": 879,
+    "stars": 880,
     "archived": false,
     "pushed": "2026-10-20",
     "desc": "",
@@ -476,7 +476,7 @@
     "synced": "2026-11-03"
   },
   "Michele-M-Media/HYPERHEN": {
-    "stars": 248,
+    "stars": 249,
     "archived": false,
     "pushed": "2026-10-30",
     "desc": "",
@@ -504,7 +504,7 @@
     "synced": "2026-11-03"
   },
   "itsPLK/ps5-payloads-mirror": {
-    "stars": 190,
+    "stars": 192,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "",
@@ -637,14 +637,14 @@
     "synced": "2026-11-03"
   },
   "pearlxcore/PS5PKGTool": {
-    "stars": 223,
+    "stars": 224,
     "archived": false,
     "pushed": "2026-10-19",
     "desc": "A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.",
     "synced": "2026-11-03"
   },
   "PSBrew/MkPFS": {
-    "stars": 192,
+    "stars": 193,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "Create and Manage Unsigned PFS (Playstation File System) image files with file compression and checksum support.",
@@ -693,7 +693,7 @@
     "synced": "2026-11-03"
   },
   "gameboy829/PS5-LZ4-Game-Compressor": {
-    "stars": 116,
+    "stars": 117,
     "archived": false,
     "pushed": "2026-10-13",
     "desc": "LZ4 game compression for PS5 homebrew — beta.1",
@@ -756,14 +756,14 @@
     "synced": "2026-11-03"
   },
   "phantomptr/ps5upload": {
-    "stars": 1018,
+    "stars": 1021,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "synced": "2026-11-03"
   },
   "overdriveps5/overdrive-releases": {
-    "stars": 751,
+    "stars": 753,
     "archived": false,
     "pushed": "2026-10-13",
     "desc": "Overdrive releases for jailbroken PS5",
@@ -777,7 +777,7 @@
     "synced": "2026-11-03"
   },
   "darkxex/ProsperoStore": {
-    "stars": 483,
+    "stars": 484,
     "archived": false,
     "pushed": "2026-10-29",
     "desc": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
@@ -791,7 +791,7 @@
     "synced": "2026-11-03"
   },
   "saawant12/orbit-store-ps5": {
-    "stars": 1318,
+    "stars": 1319,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A modern PS5 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.",
@@ -819,14 +819,14 @@
     "synced": "2026-11-03"
   },
   "elripalda/RecompStore": {
-    "stars": 328,
+    "stars": 330,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
     "synced": "2026-11-03"
   },
   "owendswang/ps5-web-file-manager": {
-    "stars": 284,
+    "stars": 285,
     "archived": false,
     "pushed": "2026-10-29",
     "desc": "A file manager for PS5 with a web UI.",
@@ -840,7 +840,7 @@
     "synced": "2026-11-03"
   },
   "JVK3R/JobeesLair": {
-    "stars": 228,
+    "stars": 229,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Standalone, content-neutral PS5 homebrew indexer and media framework. Proudly built alongside AI by JVK3R.",
@@ -868,7 +868,7 @@
     "synced": "2026-11-03"
   },
   "gasb07/ps4mount": {
-    "stars": 184,
+    "stars": 185,
     "archived": false,
     "pushed": "2026-10-29",
     "desc": "Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal storage or PS5 formatted USB storage",
@@ -987,7 +987,7 @@
     "synced": "2026-11-03"
   },
   "illusionyy/PS-Game-Patch": {
-    "stars": 412,
+    "stars": 413,
     "archived": false,
     "pushed": "2026-10-23",
     "desc": "Custom Game Patches for PlayStation 4 and PlayStation 5 Games",
@@ -1022,16 +1022,16 @@
     "synced": "2026-11-03"
   },
   "illusionyy/ps-patch-system": {
-    "stars": 202,
+    "stars": 203,
     "archived": false,
     "pushed": "2026-10-11",
     "desc": "App patching system for PS4/PS5",
     "synced": "2026-11-03"
   },
   "gasb07/NeoEnabler": {
-    "stars": 197,
+    "stars": 198,
     "archived": false,
-    "pushed": "2026-11-01",
+    "pushed": "2026-11-03",
     "desc": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
     "synced": "2026-11-03"
   },
@@ -1078,7 +1078,7 @@
     "synced": "2026-11-03"
   },
   "ps5-linux/ps5-linux-loader": {
-    "stars": 514,
+    "stars": 515,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Linux payload implementing HV exploits to run a custom bootloader",
@@ -1092,7 +1092,7 @@
     "synced": "2026-11-03"
   },
   "mihawk-99/PS5_MihawkOS": {
-    "stars": 357,
+    "stars": 358,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A Windows-inspired PS5 homebrew OS bringing 32-bit and 64-bit Windows gaming to console hardware through a custom Wine/Proton compatibility stack and native Vulkan graphics.",
@@ -1113,9 +1113,9 @@
     "synced": "2026-11-03"
   },
   "VivaLaVent/ps5-bazzite-deck": {
-    "stars": 437,
+    "stars": 439,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Bazzite Deck (Steam Gaming Mode) images for the PS5 with working Game Mode, VCN and Wi-Fi",
     "synced": "2026-11-03"
   },
@@ -1141,7 +1141,7 @@
     "synced": "2026-11-03"
   },
   "chiaki-ng/chiaki-ng": {
-    "stars": 2944,
+    "stars": 2945,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Next-Generation of Chiaki (the open-source remote play client for PlayStation)",
@@ -1190,7 +1190,7 @@
     "synced": "2026-11-03"
   },
   "atameric/ps5-portal-high-bitrate": {
-    "stars": 93,
+    "stars": 94,
     "archived": false,
     "pushed": "2026-10-21",
     "desc": "Experimental higher bitrate tools for PlayStation Portal. macOS, Windows, Linux, and an Ethernet Raspberry Pi 4 relay tested with the 100 Mbps profile.",
@@ -1358,7 +1358,7 @@
     "synced": "2026-11-03"
   },
   "awalol/DS5Dongle": {
-    "stars": 3007,
+    "stars": 3008,
     "archived": false,
     "pushed": "2026-10-28",
     "desc": "Turn your Pico 2 W into a DualSense 5 dongle.",
@@ -1610,7 +1610,7 @@
     "synced": "2026-11-03"
   },
   "ZiZc3/LiveShell": {
-    "stars": 196,
+    "stars": 197,
     "archived": false,
     "pushed": "2026-10-26",
     "desc": "Animated backgrounds for PS5 home screen.",
@@ -1624,7 +1624,7 @@
     "synced": "2026-11-03"
   },
   "X-F1REBALL-X/HearBridge-PS5": {
-    "stars": 192,
+    "stars": 193,
     "archived": false,
     "pushed": "2026-10-30",
     "desc": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
@@ -1722,7 +1722,7 @@
     "synced": "2026-11-03"
   },
   "ReynArts/ApexSenseBridge": {
-    "stars": 238,
+    "stars": 239,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Bring native PS5 DualSense adaptive triggers, haptics & touchpad features to Flydigi APEX 4, APEX 5 & APEX 6 Pro on Windows. 215+ games, Standalone + Playnite.",
@@ -1813,7 +1813,7 @@
     "synced": "2026-11-03"
   },
   "jamesst20/ps5-y2jb-installer": {
-    "stars": 99,
+    "stars": 100,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "Y2JB Installer for PS5",
@@ -1848,7 +1848,7 @@
     "synced": "2026-11-03"
   },
   "BnuuySolutions/PSVR2Toolkit": {
-    "stars": 812,
+    "stars": 813,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "Unofficial modification for the official PlayStation VR2 driver/app, which aims to improve your PlayStation VR2 experience on PC.",
@@ -1873,6 +1873,419 @@
     "archived": false,
     "pushed": "2026-07-13",
     "desc": "Lightweight header-only library for sensor fusion, gyro calibration, etc. BYO input library (eg SDL2).",
+    "synced": "2026-11-03"
+  },
+  "NetflixNHack/Netflix-N-Hack": {
+    "stars": 251,
+    "archived": false,
+    "pushed": "2026-07-06",
+    "desc": "Takes advantage of Netflix for PS5 requesting JavaScript from localhost. Using a MITM attack we can inject and execute our own JavaScript into the error screen.",
+    "synced": "2026-11-03"
+  },
+  "tcatarina/y2jb-updater": {
+    "stars": 50,
+    "archived": false,
+    "pushed": "2025-11-12",
+    "desc": "Payload to update your Y2JB files on your PS5.",
+    "synced": "2026-11-03"
+  },
+  "idlesauce/ps5-self-pager": {
+    "stars": 49,
+    "archived": false,
+    "pushed": "2026-06-09",
+    "desc": "Yet another PS5 SELF decryptor",
+    "synced": "2026-11-03"
+  },
+  "sainsaji/EVO-PLAYER-PS5": {
+    "stars": 49,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "mihawk-99/PS5_Mesa": {
+    "stars": 48,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "claimore22/ps5rs": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2026-10-23",
+    "desc": "PS5 binary analysis, virtual loading, and host-side emulation framework: SELF/ELF/PRX parsing, NID resolver, import analysis, interactive dashboards, and a loader + emulator pipeline with pure-Rust HLE modules.",
+    "synced": "2026-11-03"
+  },
+  "BringusStudios/luckma-ps5": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2026-06-26",
+    "desc": "Automated jailbreak and linux loader for the PS5 utilizing Luckfox SBCs",
+    "synced": "2026-11-03"
+  },
+  "1jtp8sobiu/ps5-pkg": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2021-07-30",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "rajeshca911/PS5-BACKPORK-KITCHEN": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2026-04-25",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "jfedor2/wheel-adapter": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2023-09-08",
+    "desc": "PS5 adapter for old Logitech wheels",
+    "synced": "2026-11-03"
+  },
+  "itsPLK/ps5-unified-autoloader": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2026-10-29",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "SKFU/ps5tools": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2020-12-11",
+    "desc": "Tools to use with PS5 related files",
+    "synced": "2026-11-03"
+  },
+  "IceNoproblem/PS5LiveBridge": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "ps5游戏机直播工具，直接直播到B站，弹幕显示在ps5游戏画面",
+    "synced": "2026-11-03"
+  },
+  "rafaelvaloto/Pico_W-Dualsense": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2026-09-10",
+    "desc": "Pico W + DualSense (PS5) — Bluetooth Classic Firmware",
+    "synced": "2026-11-03"
+  },
+  "illusionyy/ps5-fw-spoof": {
+    "stars": 44,
+    "archived": false,
+    "pushed": "2026-05-29",
+    "desc": "Patch PS4 SDK + PS5 Update version in kernel data to `99.99` without hardcoded offsets.",
+    "synced": "2026-11-03"
+  },
+  "ArkSama/PS5-PHU-Trophy-System": {
+    "stars": 43,
+    "archived": false,
+    "pushed": "2026-05-24",
+    "desc": "PS5 trophy install + unlock for dumped games on jailbroken consoles. 24 firmwares supported (4.03 to 12.70 PS5 Pro).",
+    "synced": "2026-11-03"
+  },
+  "SafaElmali/dualsense-studio": {
+    "stars": 43,
+    "archived": false,
+    "pushed": "2026-09-24",
+    "desc": "Interactive PS5 DualSense recreation with Three.js, moving controls, gamepad input, and locally bundled assets.",
+    "synced": "2026-11-03"
+  },
+  "bizkut/ps5-ffpfs-cli": {
+    "stars": 42,
+    "archived": false,
+    "pushed": "2026-06-07",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "MestreTM/ps5_pkg_virtual_shop": {
+    "stars": 42,
+    "archived": false,
+    "pushed": "2025-11-15",
+    "desc": "Host your own PS5 store and manage your pkgs.",
+    "synced": "2026-11-03"
+  },
+  "c0w-ar/ps5-bar-tool": {
+    "stars": 41,
+    "archived": false,
+    "pushed": "2026-10-15",
+    "desc": "PS5 utility to parse and dump Backup and Restore files",
+    "synced": "2026-11-03"
+  },
+  "02dnot/Jelly5": {
+    "stars": 41,
+    "archived": false,
+    "pushed": "2026-10-26",
+    "desc": "A native Jellyfin and Emby client for jailbroken PS5: its own liquid-glass interface, hardware-decoded 4K HDR",
+    "synced": "2026-11-03"
+  },
+  "soniciso1/ps5-linux-archive": {
+    "stars": 40,
+    "archived": false,
+    "pushed": "2026-09-15",
+    "desc": "PS5 Linux archive: loader, kernel patches, image builder, tools, Wi-Fi driver, prebuilt kernel packages and bootable distro images (snapshot 2026-09-15)",
+    "synced": "2026-11-03"
+  },
+  "TheKersalMassive/ReskinPS5": {
+    "stars": 39,
+    "archived": false,
+    "pushed": "2023-03-21",
+    "desc": "A PS5 Reskin for Playnite",
+    "synced": "2026-11-03"
+  },
+  "ghost1372/PSXMaster": {
+    "stars": 39,
+    "archived": false,
+    "pushed": "2026-01-05",
+    "desc": "PSXMaster is a powerful and user-friendly application designed to simplify the process of Transferring data from PC to PS5/PS4 and managing PlayStation Games.",
+    "synced": "2026-11-03"
+  },
+  "Epinorr/ps5-account-activator": {
+    "stars": 38,
+    "archived": false,
+    "pushed": "2026-10-18",
+    "desc": "PS5 Account Activator & NP Fake Signin",
+    "synced": "2026-11-03"
+  },
+  "KITATUS/DualSenseWindows_UE4": {
+    "stars": 38,
+    "archived": false,
+    "pushed": "2021-12-15",
+    "desc": "Unreal Engine 4 port of the Windows API for the PS5 DualSense controller created at Ohjurot/DualSense-Windows",
+    "synced": "2026-11-03"
+  },
+  "MeisterLone/no_ctrl": {
+    "stars": 38,
+    "archived": false,
+    "pushed": "2025-11-13",
+    "desc": "Proof-of-concept for PS5 kernel vulnerability in fsc2h_ctrl syscall (<=10.40 fw)",
+    "synced": "2026-11-03"
+  },
+  "ko1N/mouseplay": {
+    "stars": 37,
+    "archived": false,
+    "pushed": "2021-01-06",
+    "desc": "ps4/ps5 keyboard/mouse & macro tool for ps remote play",
+    "synced": "2026-11-03"
+  },
+  "DrYenyen/Drive-Cloning-For-PS4-PS5": {
+    "stars": 37,
+    "archived": false,
+    "pushed": "2026-06-02",
+    "desc": "Repo explains the research put into cloning PS4 and PS5 storage with instructions on how to do it. ",
+    "synced": "2026-11-03"
+  },
+  "ItsBlurf/BFplayer": {
+    "stars": 36,
+    "archived": false,
+    "pushed": "2026-07-31",
+    "desc": "A PS5 media and video player that also functions as a complete media library, with support for subtitles, multiple audio tracks, aspect-ratio adjustment, cropping, and many other playback settings.",
+    "synced": "2026-11-03"
+  },
+  "buzzer-re/NineS": {
+    "stars": 42,
+    "archived": false,
+    "pushed": "2025-12-15",
+    "desc": "A PlayStation 5 ELF injector",
+    "synced": "2026-11-03"
+  },
+  "seregonwar/MemDBG": {
+    "stars": 42,
+    "archived": false,
+    "pushed": "2026-09-30",
+    "desc": "MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation 5 homebrew research environments.",
+    "synced": "2026-11-03"
+  },
+  "iharosi/ha-ps5-remoteplay": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2026-09-17",
+    "desc": "Home Assistant integration to wake, standby and track PlayStation 5 consoles over local Remote Play",
+    "synced": "2026-11-03"
+  },
+  "mpereiraesaa/ps5-vulkan": {
+    "stars": 32,
+    "archived": false,
+    "pushed": "2026-09-29",
+    "desc": "Experimental Vulkan graphics and compute API for native PlayStation 5 homebrew (gfx1013).",
+    "synced": "2026-11-03"
+  },
+  "idlesauce/PS5-Exploit-Host-Self-Host-Tool": {
+    "stars": 32,
+    "archived": false,
+    "pushed": "2024-10-06",
+    "desc": "AIO Tool for self-hosting PlayStation 5 exploits",
+    "synced": "2026-11-03"
+  },
+  "Everlite/EverLive": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "EverLive: 100% blob-free userspace VFIO driver & gaming screen for AVerMedia Live Gamer 4K (GC573) — 1440p120, 4K60, L-PCM audio, zero DKMS",
+    "synced": "2026-11-03"
+  },
+  "TheCriicom/omega-dashboard": {
+    "stars": 50,
+    "archived": false,
+    "pushed": "2026-10-16",
+    "desc": "Open-source replacement Home for homebrew-enabled consoles: open-source homebrew Store, customization, music and radio, phone remote, party chat, 27 languages. No piracy: no games, no game catalogues, no connection with Overdrive. Client (C/SDL2) + self-hostable server (Node.js).",
+    "synced": "2026-11-03"
+  },
+  "Al-Azif/chukei-dns": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2026-06-03",
+    "desc": "Lightweight DNS relay server with DNS-over-HTTPS (DoH) and man-in-the-middle (MitM) functionality",
+    "synced": "2026-11-03"
+  },
+  "v1993/evdevhook2": {
+    "stars": 50,
+    "archived": false,
+    "pushed": "2024-04-06",
+    "desc": "Cemuhook UDP server for devices with modern Linux drivers",
+    "synced": "2026-11-03"
+  },
+  "AarveeGill/Phantom-Sense": {
+    "stars": 40,
+    "archived": false,
+    "pushed": "2026-05-12",
+    "desc": "Enable full DualSense/ DualSense Edge features (Adaptive Triggers, HD Haptics, Gyro, Touchpad) over Moonlight/Sunshine game streaming via Steam Deck using USB/IP forwarding , for free.",
+    "synced": "2026-11-03"
+  },
+  "psxdev/bd-jb": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2022-06-17",
+    "desc": "bd-jb for prospero",
+    "synced": "2026-11-03"
+  },
+  "Hackinside/Playstation-camera-drivers": {
+    "stars": 35,
+    "archived": false,
+    "pushed": "2022-01-09",
+    "desc": "PS4, PS5 Camera drivers, firmware and USB Device Tree Viewer tool",
+    "synced": "2026-11-03"
+  },
+  "porhe911/Common-FPS-for-PS5": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2026-10-16",
+    "desc": "Common FPS for PS5 v1.0.0  First public stable release.  Universal real-time FPS overlay for PS4 and PS5 games on PS5.  This release includes both a standalone ELF and an etaHEN plugin.",
+    "synced": "2026-11-03"
+  },
+  "daeken/EmpireOfSteel": {
+    "stars": 32,
+    "archived": false,
+    "pushed": "2023-02-25",
+    "desc": "A prototype C# PS4/PS5 emulator",
+    "synced": "2026-11-03"
+  },
+  "robin2kk/Goldengames-PS5-Autoloader": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2026-08-31",
+    "desc": "Goldengames PS5 Autoloader — Auto Jailbreak, etaHEN, Kstuff & Payload Launcher.",
+    "synced": "2026-11-03"
+  },
+  "kerrdec97/ps5-date-time-sync": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2026-10-10",
+    "desc": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
+    "synced": "2026-11-03"
+  },
+  "zecoxao/FTPS5": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2022-10-12",
+    "desc": "ps5 ftp for the webkit 4.03 4.50 4.51",
+    "synced": "2026-11-03"
+  },
+  "strongt1me/PS5-Dump-Image-Converter": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Converter Tool",
+    "synced": "2026-11-03"
+  },
+  "haritha99ch/HorizonHaptics": {
+    "stars": 49,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "HorizonHaptics - Forza Horizon 6 DualSense adaptive triggers",
+    "synced": "2026-11-03"
+  },
+  "bibuq0/DSdongle-bl616": {
+    "stars": 38,
+    "archived": false,
+    "pushed": "2026-10-25",
+    "desc": "基于 LCTech BL616 开发板的 DualSense 无线手柄适配器固件。将 DualSense / DualSense Edge 手柄通过蓝牙经典（BR/EDR）HID连接到BL616，再通过USBHID透传给主机，主机端呈现为标准有线DualSense或DualSense Edge。带有伴生应用程序能调整手柄各项参数和自定义按键映射。",
+    "synced": "2026-11-03"
+  },
+  "Sonny-lyc/dualsense-sfx-haptics": {
+    "stars": 37,
+    "archived": false,
+    "pushed": "2026-07-17",
+    "desc": "给 PC《只狼》补 DualSense 细腻音效触觉：只有音效震动，音乐/语音不震（Hook FMOD 引擎）",
+    "synced": "2026-11-03"
+  },
+  "Sar1911/DualSenseCompanion": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2025-03-24",
+    "desc": "A Companion app for the PS5 controller for PC gaming.",
+    "synced": "2026-11-03"
+  },
+  "cow-killer/dualsense-led-configurator": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2023-02-20",
+    "desc": "Change LEDs on DualSense (Linux only)",
+    "synced": "2026-11-03"
+  },
+  "JX5S/DP_aux_emulator": {
+    "stars": 48,
+    "archived": false,
+    "pushed": "2024-06-22",
+    "desc": "Board for modifying traffic on DP-aux. Specifically, board is made for correcting false information provided by the PSVR2 making it not work on PC. Except for DP-aux, it is a passive extension of USB-C.",
+    "synced": "2026-11-03"
+  },
+  "BnuuySolutions/PSVR2Toolkit.VRCFT": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2026-06-30",
+    "desc": "Unofficial VRCFaceTracking module which provides eye-tracking support for PlayStation VR2, using PlayStation VR2 Toolkit.",
+    "synced": "2026-11-03"
+  },
+  "unterschall/psvr2-linux-adapter": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2026-06-29",
+    "desc": "PSVR2 Linux Adapter Project ",
+    "synced": "2026-11-03"
+  },
+  "AdamChesters/psvr2passthrough": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2026-10-17",
+    "desc": "Sony PSVR2 OpenXR passthrough camera layer. Mixed reality on PC! ",
+    "synced": "2026-11-03"
+  },
+  "ps5-payload-dev/linkdev": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2025-06-28",
+    "desc": "Link devices to jailbroken PS5s without acess to the PSN network",
+    "synced": "2026-11-03"
+  },
+  "ps5-payload-dev/bdj-ipv6-hen": {
+    "stars": 41,
+    "archived": false,
+    "pushed": "2026-05-11",
+    "desc": "A BD-J homebrew enabler for PS5s running firmwares 3.00-4.51",
     "synced": "2026-11-03"
   }
 }
