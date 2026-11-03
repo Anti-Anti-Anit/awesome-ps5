@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-![Projects](https://img.shields.io/badge/projects-327-brightgreen)
-![Stars](https://img.shields.io/badge/stars-146116-yellow)
+![Projects](https://img.shields.io/badge/projects-328-brightgreen)
+![Stars](https://img.shields.io/badge/stars-146238-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 PlayStation 5 相关项目，覆盖越狱、homebrew、模拟器、游戏包工具、Linux、串流与手柄生态。
 
-- 共 **327** 个项目，合计 **146,116** star
+- 共 **328** 个项目，合计 **146,238** star
 - 数据同步于 2026-11-03，其中 13 个仓库已归档（🪦），80 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -36,11 +36,11 @@
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,814 | 自动把 PS5 可执行文件移植到 Linux / Windows |
-| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,543 | PS5 转译层，支持 Windows / Linux / macOS |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,828 | 自动把 PS5 可执行文件移植到 Linux / Windows |
+| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,546 | PS5 转译层，支持 Windows / Linux / macOS |
 | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,520 | 实验性 PS5 模拟器 |
 | [InoriRus/Kyty](https://github.com/InoriRus/Kyty) | 3,243 | PS4 / PS5 模拟器原版项目 |
-| [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 559 | KytyPS5 分支，合并着色器与渲染修复 |
+| [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 560 | KytyPS5 分支，合并着色器与渲染修复 |
 | [ymatrix1/PortPS5](https://github.com/ymatrix1/PortPS5) | 426 | 把解密后的 PS5 游戏重链接为 Windows 原生程序 |
 | [Force67/prosperity](https://github.com/Force67/prosperity) | 411 | PS4 / PS5 低层模拟（LLE）研究 |
 | [mpereiraesaa/prospero-win](https://github.com/mpereiraesaa/prospero-win) | 247 | PS5 homebrew 的 Windows 兼容运行时 |
@@ -59,12 +59,12 @@
 | :--- | ---: | :--- |
 | [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2) | 1,620 | PCSX2 的 PS5 移植，原生运行 PS2 游戏 |
 | [premohq/PS5-ECAM](https://github.com/premohq/PS5-ECAM) | 434 | 在 PS5 上跑 Wii U / 3DS / DS / Switch 游戏 |
-| [mihawk-99/PS5_RetroArch](https://github.com/mihawk-99/PS5_RetroArch) | 424 | PS5 版 RetroArch，35 个核心 / 44 个平台 |
+| [mihawk-99/PS5_RetroArch](https://github.com/mihawk-99/PS5_RetroArch) | 423 | PS5 版 RetroArch，35 个核心 / 44 个平台 |
 | [BrinooTk/PS5X360](https://github.com/BrinooTk/PS5X360) | 399 | 基于 Xenia Canary 的 Xbox 360 模拟器 |
 | [holdmysocks/mcla-recomp](https://github.com/holdmysocks/mcla-recomp) | 228 | 《湾岸午夜俱乐部：洛杉矶》静态重编译，PC + PS5 |
 | [elripalda/Porpoise-Dolphin-Emulator-for-PS5](https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5) | 220 | Dolphin 移植，在 PS5 上玩 GameCube / Wii |
 | [ZiZc3/XPSemu](https://github.com/ZiZc3/XPSemu) | 204 | Xemu 移植，初代 Xbox 模拟器 |
-| [Swordpdf/ProsperoEden](https://github.com/Swordpdf/ProsperoEden) 🆕 | 161 | Eden（Switch 模拟器）的非官方 PS5 主机端移植，画面、音频、手柄与存档已跑通的早期 Alpha |
+| [Swordpdf/ProsperoEden](https://github.com/Swordpdf/ProsperoEden) 🆕 | 162 | Eden（Switch 模拟器）的非官方 PS5 主机端移植，画面、音频、手柄与存档已跑通的早期 Alpha |
 | [kamb205/KB-RPCS3](https://github.com/kamb205/KB-RPCS3) | 101 | RPCS3 的非官方 PS5 移植 |
 | [SynoPiia/PSXS5](https://github.com/SynoPiia/PSXS5) | 98 | PS1 模拟器，基于 PCSX-ReARMed |
 | [darkxex/SwanStationPS5](https://github.com/darkxex/SwanStationPS5) | 94 | PS1 模拟器，基于 SwanStation |
@@ -83,7 +83,7 @@ WebKit / 内核 / 虚拟机管理程序漏洞，以及漏洞托管服务。
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
 | [ntfargo/Relapse-Exploit](https://github.com/ntfargo/Relapse-Exploit) | 2,644 | PS5 7.00 – 13.60 的完整漏洞利用链 |
-| [Gezine/Y2JB](https://github.com/Gezine/Y2JB) | 1,653 | 利用 PS5 YouTube 应用实现用户态代码执行 |
+| [Gezine/Y2JB](https://github.com/Gezine/Y2JB) | 1,655 | 利用 PS5 YouTube 应用实现用户态代码执行 |
 | [Al-Azif/ps4-exploit-host](https://github.com/Al-Azif/ps4-exploit-host) | 1,220 | 一键漏洞托管服务（PS4 / PS5） |
 | [Cryptogenic/PS5-IPV6-Kernel-Exploit](https://github.com/Cryptogenic/PS5-IPV6-Kernel-Exploit) | 932 | WebKit 内核漏洞，可任意读写 |
 | [PS5Dev/Byepervisor-Reborn](https://github.com/PS5Dev/Byepervisor-Reborn) | 531 | PS5 虚拟机管理程序漏洞利用（复活版） |
@@ -129,8 +129,8 @@ WebKit / 内核 / 虚拟机管理程序漏洞，以及漏洞托管服务。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) | 1,342 | 越狱后自动注入载荷的加载器 |
-| [EchoStretch/kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | 880 | kstuff 内核补丁轻量版 |
+| [itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) | 1,344 | 越狱后自动注入载荷的加载器 |
+| [EchoStretch/kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | 882 | kstuff 内核补丁轻量版 |
 | [etaHEN/etaHEN](https://github.com/etaHEN/etaHEN) | 830 | 一体化 HEN 载荷 |
 | [itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) | 706 | Web 面板管理、导入与自动更新载荷 |
 | [aydencharles/onionHEN](https://github.com/aydencharles/onionHEN) | 492 | HEN 激活器 |
@@ -138,7 +138,7 @@ WebKit / 内核 / 虚拟机管理程序漏洞，以及漏洞托管服务。
 | [Michele-M-Media/HYPERHEN](https://github.com/Michele-M-Media/HYPERHEN) | 249 | HEN 实现 |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | 225 | 8080 端口的 Web 服务器载荷 |
 | [PS5Dev/PS5SDK](https://github.com/PS5Dev/PS5SDK) | 221 | 构建与越狱加载器兼容的载荷 SDK |
-| [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | 204 | FTP 服务器载荷（PS4 / PS5） |
+| [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | 205 | FTP 服务器载荷（PS4 / PS5） |
 | [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) | 192 | 常用载荷镜像 |
 | [flatz/ida_ps5_elf_plugin](https://github.com/flatz/ida_ps5_elf_plugin) | 156 | IDA 的 PS5 ELF 加载插件 |
 | [ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) | 154 | 9021 端口接收 ELF 载荷 |
@@ -183,7 +183,7 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 | [pearlxcore/PS5PKGTool](https://github.com/pearlxcore/PS5PKGTool) | 224 | Windows 端 PS5 dump 与镜像管理 |
 | [PSBrew/MkPFS](https://github.com/PSBrew/MkPFS) | 193 | 创建与管理未签名 PFS 镜像 |
 | [KINGDKAK/PS5-FFPFSC-PRO](https://github.com/KINGDKAK/PS5-FFPFSC-PRO) | 163 | PS5 游戏压缩工具 |
-| [thanhsondev/PSVIETHOA-FPKG-Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) | 151 | FPKG 构建工具 |
+| [thanhsondev/PSVIETHOA-FPKG-Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) | 152 | FPKG 构建工具 |
 | [Nazky/Lazy_AMPR](https://github.com/Nazky/Lazy_AMPR) | 140 | 把 ampr 游戏重新压缩为 LZ4 |
 | [AphelionWasTaken/PySN](https://github.com/AphelionWasTaken/PySN) | 139 | PS3 / PS4 / PS5 更新包下载器 |
 | [kerrdec97/PS5-Backport-GUI](https://github.com/kerrdec97/PS5-Backport-GUI) | 126 | PS5 降级移植图形界面 |
@@ -211,15 +211,15 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [saawant12/orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) | 1,319 | PS5 下载管理器，带电视端应用与手机遥控 |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | 1,021 | 向越狱 PS5 推送游戏、应用与 homebrew |
+| [saawant12/orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) | 1,320 | PS5 下载管理器，带电视端应用与手机遥控 |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | 1,022 | 向越狱 PS5 推送游戏、应用与 homebrew |
 | [overdriveps5/overdrive-releases](https://github.com/overdriveps5/overdrive-releases) | 753 | Overdrive 发行版 |
 | [D3ATHLY/blackbox](https://github.com/D3ATHLY/blackbox) | 706 | PS5 包安装器 |
 | [darkxex/ProsperoStore](https://github.com/darkxex/ProsperoStore) | 484 | PS5 原生应用商店 |
 | [pegasus-ps5/pegasus-dl](https://github.com/pegasus-ps5/pegasus-dl) | 455 | 在 PS5 上直连下载游戏包 |
 | [elripalda/RecompStore](https://github.com/elripalda/RecompStore) | 330 | 重编译 homebrew 应用商店 |
 | [deox1111/ps5-library](https://github.com/deox1111/ps5-library) | 306 | 越狱 PS5 游戏库：选游戏即下载安装 |
-| [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) | 291 | PS5 全能管理器 |
+| [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) | 292 | PS5 全能管理器 |
 | [owendswang/ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) | 285 | 带 Web UI 的文件管理器 |
 | [itsPLK/ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) | 241 | 简洁的包管理器 |
 | [JVK3R/JobeesLair](https://github.com/JVK3R/JobeesLair) | 229 | 内容中立的 homebrew 索引与媒体框架 |
@@ -236,10 +236,11 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 | [nexgen999/PS5-Repository-List](https://github.com/nexgen999/PS5-Repository-List) | 109 | PS5 软件仓库列表 |
 | [manos555555/PS5-Suite](https://github.com/manos555555/PS5-Suite) | 107 | 一体化管理套件：并行传输、挂载、存档 |
 | [s0liton/RommPS](https://github.com/s0liton/RommPS) | 106 | RomM 服务器客户端 |
-| [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 🆕 | 100 | 桌面 / 安卓端一键工具：装 YouTube、写入 download0.dat、离线激活本地账号并阻止更新，把主机调整成 Y2JB 需要的状态 |
+| [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 🆕 | 101 | 桌面 / 安卓端一键工具：装 YouTube、写入 download0.dat、离线激活本地账号并阻止更新，把主机调整成 Y2JB 需要的状态 |
 | [NookieAI/PS4-Vault](https://github.com/NookieAI/PS4-Vault) | 100 | 扫描、整理 PKG 游戏库并通过局域网装进越狱主机的桌面工具（GoldHEN / etaHEN，PS4 与 PS5） |
 | [nexgen999/PS5-Super-PLDMGR-Auto-Updater](https://github.com/nexgen999/PS5-Super-PLDMGR-Auto-Updater) | 99 | PLDMGR 自动更新工具 |
 | [EchoStretch/dump_installer](https://github.com/EchoStretch/dump_installer) | 93 | dump 安装器 |
+| [NookieAI/kura](https://github.com/NookieAI/kura) | 87 | 扫描、识别、整理并传输 PS1–PS5 与 Vita 游戏库，自带一个管安装、金手指、存档与风扇的 PS5 载荷 |
 | [ChillQuant/direct-stream-ps5](https://github.com/ChillQuant/direct-stream-ps5) | 81 | 并行下载流引擎与本地 Web 面板 |
 | [OptiTronOffical/OptiStore](https://github.com/OptiTronOffical/OptiStore) 🆕 | 75 | PS4 / PS5 游戏包库浏览前端 |
 | [ItsBlurf/BFpilot](https://github.com/ItsBlurf/BFpilot) | 67 | 浏览器文件管理器 |
@@ -276,9 +277,9 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
 | [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | 515 | 利用 HV 漏洞运行自定义引导的 Linux 载荷 |
-| [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 439 | PS5 上的 Bazzite 游戏模式镜像 |
+| [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 440 | PS5 上的 Bazzite 游戏模式镜像 |
 | [akandr/bc250](https://github.com/akandr/bc250) | 426 | BC-250 上的 Ollama + Vulkan 推理配置 |
-| [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 358 | Windows 风格的 PS5 homebrew 系统 |
+| [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 359 | Windows 风格的 PS5 homebrew 系统 |
 | [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) | 298 | 支持 13.60 / PS5 Pro 的 Linux 引导分支 |
 | [pLabs5/pLinux5-NG](https://github.com/pLabs5/pLinux5-NG) 🪦 | 196 | 面向 8.xx – 13.xx 高版本固件的 Linux |
 | [mihawk-99/PS5_Vulkan](https://github.com/mihawk-99/PS5_Vulkan) | 119 | 基于 Mesa / RADV 的 PS5 原生 Vulkan 驱动 |
@@ -294,10 +295,10 @@ PS5 远程游玩客户端、推流与远程控制。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) | 2,945 | 新一代开源 PS Remote Play 客户端 |
-| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 974 | 在越狱 PS5 上串流 Steam 库里的 Windows 游戏 |
+| [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) | 2,946 | 新一代开源 PS Remote Play 客户端 |
+| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 975 | 在越狱 PS5 上串流 Steam 库里的 Windows 游戏 |
 | [Geocld/PeaSyo](https://github.com/Geocld/PeaSyo) | 387 | Android 开源远程游玩客户端 |
-| [chiaki-ng/akira](https://github.com/chiaki-ng/akira) | 245 | Switch 上的 PS Remote Play 界面（基于 chiaki-ng） |
+| [chiaki-ng/akira](https://github.com/chiaki-ng/akira) | 244 | Switch 上的 PS Remote Play 界面（基于 chiaki-ng） |
 | [dhleong/playactor](https://github.com/dhleong/playactor) | 157 | 与 PlayStation 设备交互的工具 |
 | [LedyBacer/ProsperoLight](https://github.com/LedyBacer/ProsperoLight) | 148 | Moonlight 的非官方 PS5 移植（串流） |
 | [jbg77/chiaki](https://github.com/jbg77/chiaki) | 96 | Chiaki 远程游玩分支 |
@@ -360,7 +361,7 @@ PS5 手柄的驱动、固件、自适应扳机与跨平台工具。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,009 | 把 Pico 2 W 变成 DualSense 无线接收器 |
+| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,010 | 把 Pico 2 W 变成 DualSense 无线接收器 |
 | [Paliverse/DualSenseX](https://github.com/Paliverse/DualSenseX) 🆕 | 1,654 | PC 端连接 DualSense，启用自适应扳机并模拟 Xbox 360 / DualShock 4 手柄 |
 | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | 876 | 用手柄当鼠标键盘，支持 DualSense 体感 |
 | [daidr/dualsense-tester](https://github.com/daidr/dualsense-tester) | 588 | 浏览器里测试 DualSense / Edge |
@@ -424,7 +425,7 @@ PS5 手柄的驱动、固件、自适应扳机与跨平台工具。
 | :--- | ---: | :--- |
 | [cobanov/PS5LM](https://github.com/cobanov/PS5LM) | 798 | 在越狱 PS5 上跑 llama.cpp 本地大模型 |
 | [abhi245y/PS5LM-Plus](https://github.com/abhi245y/PS5LM-Plus) | 498 | PS5 本地大模型运行方案的扩展版 |
-| [ZiZc3/LiveShell](https://github.com/ZiZc3/LiveShell) | 197 | PS5 主界面动态背景 |
+| [ZiZc3/LiveShell](https://github.com/ZiZc3/LiveShell) | 198 | PS5 主界面动态背景 |
 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) | 193 | 让越狱 PS5 的游戏音频输出到任意蓝牙耳机 |
 | [RafaelNGP/xbox-cloud-gaming-ps5](https://github.com/RafaelNGP/xbox-cloud-gaming-ps5) | 187 | PS5 上的 Xbox 云游戏应用 |
 | [Sp9nky/unofficial-stremio-ps5-port](https://github.com/Sp9nky/unofficial-stremio-ps5-port) | 98 | 非官方 Stremio 客户端 |

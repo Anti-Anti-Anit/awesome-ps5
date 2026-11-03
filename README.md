@@ -2,13 +2,13 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Projects](https://img.shields.io/badge/projects-327-brightgreen)
-![Stars](https://img.shields.io/badge/stars-146116-yellow)
+![Projects](https://img.shields.io/badge/projects-328-brightgreen)
+![Stars](https://img.shields.io/badge/stars-146238-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the PlayStation 5 with **more than 30 stars** — jailbreak, homebrew, emulators, packaging tools, Linux, streaming and controller ecosystem.
 
-- **327** projects · **146,116** stars in total
+- **328** projects · **146,238** stars in total
 - Data synced on 2026-11-03 · 13 archived repositories (🪦) · 80 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -36,11 +36,11 @@ Run PS5 titles on PC, or port PS5 executables to other platforms.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,814 | Automatically ports PS5 executables to Linux and Windows |
-| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,543 | PS5 translation layer for Windows, Linux and macOS |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,828 | Automatically ports PS5 executables to Linux and Windows |
+| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,546 | PS5 translation layer for Windows, Linux and macOS |
 | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,520 | Experimental PlayStation 5 emulator |
 | [InoriRus/Kyty](https://github.com/InoriRus/Kyty) | 3,243 | Original PS4 & PS5 emulator project |
-| [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 559 | KytyPS5 fork with merged shader and renderer fixes |
+| [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 560 | KytyPS5 fork with merged shader and renderer fixes |
 | [ymatrix1/PortPS5](https://github.com/ymatrix1/PortPS5) | 426 | Re-links decrypted PS5 dumps into native Windows executables |
 | [Force67/prosperity](https://github.com/Force67/prosperity) | 411 | Low-level (LLE) emulation research for PS4 & PS5 |
 | [mpereiraesaa/prospero-win](https://github.com/mpereiraesaa/prospero-win) | 247 | Windows compatibility runtime for native PS5 homebrew |
@@ -59,12 +59,12 @@ Play other consoles' games as homebrew on a jailbroken PS5.
 | :--- | ---: | :--- |
 | [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2) | 1,620 | PCSX2 port that runs PS2 games natively on PS5 |
 | [premohq/PS5-ECAM](https://github.com/premohq/PS5-ECAM) | 434 | Wii U, 3DS, DS and Switch emulation on PS5 |
-| [mihawk-99/PS5_RetroArch](https://github.com/mihawk-99/PS5_RetroArch) | 424 | RetroArch for PS5 with 35 cores and 44 systems |
+| [mihawk-99/PS5_RetroArch](https://github.com/mihawk-99/PS5_RetroArch) | 423 | RetroArch for PS5 with 35 cores and 44 systems |
 | [BrinooTk/PS5X360](https://github.com/BrinooTk/PS5X360) | 399 | Xbox 360 emulator built on Xenia Canary |
 | [holdmysocks/mcla-recomp](https://github.com/holdmysocks/mcla-recomp) | 228 | Static recompilation of Midnight Club: LA for PC and PS5 |
 | [elripalda/Porpoise-Dolphin-Emulator-for-PS5](https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5) | 220 | Dolphin port for GameCube and Wii games |
 | [ZiZc3/XPSemu](https://github.com/ZiZc3/XPSemu) | 204 | Xemu port for original Xbox games |
-| [Swordpdf/ProsperoEden](https://github.com/Swordpdf/ProsperoEden) 🆕 | 161 | Unofficial PS5 homebrew port of the Eden emulator; video, audio, controller input and saves confirmed working in early alpha |
+| [Swordpdf/ProsperoEden](https://github.com/Swordpdf/ProsperoEden) 🆕 | 162 | Unofficial PS5 homebrew port of the Eden emulator; video, audio, controller input and saves confirmed working in early alpha |
 | [kamb205/KB-RPCS3](https://github.com/kamb205/KB-RPCS3) | 101 | Unofficial RPCS3 port for PS5 |
 | [SynoPiia/PSXS5](https://github.com/SynoPiia/PSXS5) | 98 | PS1 emulator based on PCSX-ReARMed |
 | [darkxex/SwanStationPS5](https://github.com/darkxex/SwanStationPS5) | 94 | PS1 emulator based on SwanStation |
@@ -83,7 +83,7 @@ WebKit, kernel and hypervisor exploits, plus exploit hosts.
 | Project | Star | Description |
 | :--- | ---: | :--- |
 | [ntfargo/Relapse-Exploit](https://github.com/ntfargo/Relapse-Exploit) | 2,644 | Full exploit chain for PS5 7.00 – 13.60 |
-| [Gezine/Y2JB](https://github.com/Gezine/Y2JB) | 1,653 | Userland code execution via the PS5 YouTube app |
+| [Gezine/Y2JB](https://github.com/Gezine/Y2JB) | 1,655 | Userland code execution via the PS5 YouTube app |
 | [Al-Azif/ps4-exploit-host](https://github.com/Al-Azif/ps4-exploit-host) | 1,220 | One-click exploit hosting for PS4 and PS5 |
 | [Cryptogenic/PS5-IPV6-Kernel-Exploit](https://github.com/Cryptogenic/PS5-IPV6-Kernel-Exploit) | 932 | WebKit-based kernel exploit with arbitrary read/write |
 | [PS5Dev/Byepervisor-Reborn](https://github.com/PS5Dev/Byepervisor-Reborn) | 531 | PS5 hypervisor exploit, revived |
@@ -129,8 +129,8 @@ Payload loaders, kernel patches, SDKs and debuggers.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) | 1,342 | Automated payload loader for exploited consoles |
-| [EchoStretch/kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | 880 | Lightweight build of the kstuff kernel patch |
+| [itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) | 1,344 | Automated payload loader for exploited consoles |
+| [EchoStretch/kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | 882 | Lightweight build of the kstuff kernel patch |
 | [etaHEN/etaHEN](https://github.com/etaHEN/etaHEN) | 830 | All-in-one HEN payload |
 | [itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) | 706 | Web dashboard to manage, import and auto-update payloads |
 | [aydencharles/onionHEN](https://github.com/aydencharles/onionHEN) | 492 | HEN enabler |
@@ -138,7 +138,7 @@ Payload loaders, kernel patches, SDKs and debuggers.
 | [Michele-M-Media/HYPERHEN](https://github.com/Michele-M-Media/HYPERHEN) | 249 | HEN implementation |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | 225 | Web server payload listening on port 8080 |
 | [PS5Dev/PS5SDK](https://github.com/PS5Dev/PS5SDK) | 221 | SDK for payloads compatible with the WebKit + kernel loader |
-| [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | 204 | FTP server payload for PS4 and PS5 |
+| [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | 205 | FTP server payload for PS4 and PS5 |
 | [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) | 192 | Mirror of common payloads |
 | [flatz/ida_ps5_elf_plugin](https://github.com/flatz/ida_ps5_elf_plugin) | 156 | PS5 ELF loader plugin for IDA |
 | [ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) | 154 | ELF payload loader on port 9021 |
@@ -183,7 +183,7 @@ Parse, build and compress PKG, PFS, PUP and SELF files.
 | [pearlxcore/PS5PKGTool](https://github.com/pearlxcore/PS5PKGTool) | 224 | Manage PS5 dumps and images on Windows |
 | [PSBrew/MkPFS](https://github.com/PSBrew/MkPFS) | 193 | Create and manage unsigned PFS images |
 | [KINGDKAK/PS5-FFPFSC-PRO](https://github.com/KINGDKAK/PS5-FFPFSC-PRO) | 163 | PS5 game compression utility |
-| [thanhsondev/PSVIETHOA-FPKG-Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) | 151 | FPKG builder |
+| [thanhsondev/PSVIETHOA-FPKG-Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) | 152 | FPKG builder |
 | [Nazky/Lazy_AMPR](https://github.com/Nazky/Lazy_AMPR) | 140 | Recompress ampr games into LZ4 |
 | [AphelionWasTaken/PySN](https://github.com/AphelionWasTaken/PySN) | 139 | Game update downloader for PS3, PS4 and PS5 |
 | [kerrdec97/PS5-Backport-GUI](https://github.com/kerrdec97/PS5-Backport-GUI) | 126 | GUI for PS5 backporting |
@@ -211,15 +211,15 @@ Install games, manage files, download and back up.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [saawant12/orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) | 1,319 | PS5 download manager with a TV app and phone remote |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | 1,021 | Send games, apps and homebrew to a jailbroken PS5 |
+| [saawant12/orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) | 1,320 | PS5 download manager with a TV app and phone remote |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | 1,022 | Send games, apps and homebrew to a jailbroken PS5 |
 | [overdriveps5/overdrive-releases](https://github.com/overdriveps5/overdrive-releases) | 753 | Overdrive releases for jailbroken consoles |
 | [D3ATHLY/blackbox](https://github.com/D3ATHLY/blackbox) | 706 | Package installer for PS5 |
 | [darkxex/ProsperoStore](https://github.com/darkxex/ProsperoStore) | 484 | Native PS5 homebrew store |
 | [pegasus-ps5/pegasus-dl](https://github.com/pegasus-ps5/pegasus-dl) | 455 | Direct package downloads on the console |
 | [elripalda/RecompStore](https://github.com/elripalda/RecompStore) | 330 | Homebrew store for recompiled games |
 | [deox1111/ps5-library](https://github.com/deox1111/ps5-library) | 306 | Pick a game, it downloads and installs it |
-| [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) | 291 | All-in-one manager for PS5 |
+| [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) | 292 | All-in-one manager for PS5 |
 | [owendswang/ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) | 285 | File manager with a web UI |
 | [itsPLK/ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) | 241 | Clean package manager for PS5 |
 | [JVK3R/JobeesLair](https://github.com/JVK3R/JobeesLair) | 229 | Content-neutral homebrew indexer and media framework |
@@ -236,10 +236,11 @@ Install games, manage files, download and back up.
 | [nexgen999/PS5-Repository-List](https://github.com/nexgen999/PS5-Repository-List) | 109 | List of PS5 repositories |
 | [manos555555/PS5-Suite](https://github.com/manos555555/PS5-Suite) | 107 | All-in-one suite: parallel transfer, mounting and saves |
 | [s0liton/RommPS](https://github.com/s0liton/RommPS) | 106 | RomM server client for jailbroken PS5 |
-| [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 🆕 | 100 | Cross-platform (Windows / macOS / Linux / Android) helper that prepares a PS5 for Y2JB: installs YouTube, places download0.dat, activates a local account and blocks YouTube updates |
+| [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 🆕 | 101 | Cross-platform (Windows / macOS / Linux / Android) helper that prepares a PS5 for Y2JB: installs YouTube, places download0.dat, activates a local account and blocks YouTube updates |
 | [NookieAI/PS4-Vault](https://github.com/NookieAI/PS4-Vault) | 100 | Electron app that scans, organises and wirelessly installs PKG files to a jailbroken PS4 or PS5 (GoldHEN / etaHEN) |
 | [nexgen999/PS5-Super-PLDMGR-Auto-Updater](https://github.com/nexgen999/PS5-Super-PLDMGR-Auto-Updater) | 99 | Auto-updater for PLDMGR |
 | [EchoStretch/dump_installer](https://github.com/EchoStretch/dump_installer) | 93 | Dump installer |
+| [NookieAI/kura](https://github.com/NookieAI/kura) | 87 | Scan, identify, organize, and transfer your PS1-PS5 & Vita game library (Windows, macOS, Linux), with a bundled PS5 payload for installs, cheats, saves, and fan control |
 | [ChillQuant/direct-stream-ps5](https://github.com/ChillQuant/direct-stream-ps5) | 81 | Parallel download engine with a local web dashboard |
 | [OptiTronOffical/OptiStore](https://github.com/OptiTronOffical/OptiStore) 🆕 | 75 | Front end for browsing PS4 and PS5 package libraries. |
 | [ItsBlurf/BFpilot](https://github.com/ItsBlurf/BFpilot) | 67 | Browser-based file manager |
@@ -276,9 +277,9 @@ Running Linux on PS5 and BC-250 (PS5 APU) projects.
 | Project | Star | Description |
 | :--- | ---: | :--- |
 | [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | 515 | Linux payload using HV exploits to run a custom bootloader |
-| [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 439 | Bazzite gaming mode images for PS5 |
+| [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 440 | Bazzite gaming mode images for PS5 |
 | [akandr/bc250](https://github.com/akandr/bc250) | 426 | Ollama + Vulkan inference on BC-250 |
-| [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 358 | Windows-inspired PS5 homebrew OS |
+| [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 359 | Windows-inspired PS5 homebrew OS |
 | [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) | 298 | Linux loader fork with 13.60 and PS5 Pro support |
 | [pLabs5/pLinux5-NG](https://github.com/pLabs5/pLinux5-NG) 🪦 | 196 | Linux for higher firmware (8.xx – 13.xx) |
 | [mihawk-99/PS5_Vulkan](https://github.com/mihawk-99/PS5_Vulkan) | 119 | Native Vulkan driver powered by Mesa / RADV |
@@ -294,10 +295,10 @@ Remote play clients, broadcasts and remote control.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) | 2,945 | Next-generation open-source PS Remote Play client |
-| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 974 | Play your Steam library's Windows games on a jailbroken PS5. |
+| [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) | 2,946 | Next-generation open-source PS Remote Play client |
+| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 975 | Play your Steam library's Windows games on a jailbroken PS5. |
 | [Geocld/PeaSyo](https://github.com/Geocld/PeaSyo) | 387 | Open-source remote play client for Android |
-| [chiaki-ng/akira](https://github.com/chiaki-ng/akira) | 245 | PS Remote Play GUI for Nintendo Switch |
+| [chiaki-ng/akira](https://github.com/chiaki-ng/akira) | 244 | PS Remote Play GUI for Nintendo Switch |
 | [dhleong/playactor](https://github.com/dhleong/playactor) | 157 | Tools to interact with PlayStation devices |
 | [LedyBacer/ProsperoLight](https://github.com/LedyBacer/ProsperoLight) | 148 | Unofficial Moonlight port for game streaming |
 | [jbg77/chiaki](https://github.com/jbg77/chiaki) | 96 | Chiaki remote play fork |
@@ -360,7 +361,7 @@ Drivers, firmware, adaptive triggers and cross-platform tooling for the PS5 pad.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,009 | Turn a Pico 2 W into a DualSense dongle |
+| [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) | 3,010 | Turn a Pico 2 W into a DualSense dongle |
 | [Paliverse/DualSenseX](https://github.com/Paliverse/DualSenseX) 🆕 | 1,654 | Connect your DualSense Controller, use Adaptive Triggers, Emulate Xbox 360 or DualShock 4 through USB or Bluetooth on PC |
 | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | 876 | Map gamepads to mouse and keyboard with gyro support |
 | [daidr/dualsense-tester](https://github.com/daidr/dualsense-tester) | 588 | Test DualSense and Edge in the browser |
@@ -424,7 +425,7 @@ Media apps, AI, UI and development resources running on PS5.
 | :--- | ---: | :--- |
 | [cobanov/PS5LM](https://github.com/cobanov/PS5LM) | 798 | Run llama.cpp LLMs natively on a jailbroken PS5 |
 | [abhi245y/PS5LM-Plus](https://github.com/abhi245y/PS5LM-Plus) | 498 | Extended build of the PS5 local LLM setup |
-| [ZiZc3/LiveShell](https://github.com/ZiZc3/LiveShell) | 197 | Animated backgrounds for the PS5 home screen |
+| [ZiZc3/LiveShell](https://github.com/ZiZc3/LiveShell) | 198 | Animated backgrounds for the PS5 home screen |
 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) | 193 | Route PS5 game audio to any Bluetooth headset |
 | [RafaelNGP/xbox-cloud-gaming-ps5](https://github.com/RafaelNGP/xbox-cloud-gaming-ps5) | 187 | Xbox Cloud Gaming app for PS5 homebrew |
 | [Sp9nky/unofficial-stremio-ps5-port](https://github.com/Sp9nky/unofficial-stremio-ps5-port) | 98 | Unofficial Stremio client for PS5 |

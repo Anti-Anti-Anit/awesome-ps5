@@ -29,6 +29,12 @@ const QUERIES = [
   'topic:ps5 stars:>50',
   'topic:playstation-5 stars:>50',
   'topic:ps5-homebrew stars:>50',
+  // 细粒度话题标签是作者自己打的，能捞到描述里不写 PS5 的载荷与工具仓库
+  'topic:ps5-payload stars:>50',
+  'topic:ps5-emulator stars:>50',
+  'topic:ps5-tools stars:>50',
+  'topic:etahen stars:>50',
+  'topic:shadowmountplus stars:>50',
   'topic:dualsense stars:>50',
   'topic:playstation-homebrew stars:>50',
   'topic:ps5-jailbreak stars:>50',

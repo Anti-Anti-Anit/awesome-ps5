@@ -343,6 +343,7 @@
   {"repo":"unterschall/psvr2-linux-adapter","cat":"hardware","zh":"让 PSVR2 能在 Linux 上使用的适配工程","en":"PSVR2 adapter project for Linux","auto":true},
   {"repo":"AdamChesters/psvr2passthrough","cat":"hardware","zh":"PSVR2 的 OpenXR 透视相机层，在 PC 上做混合现实","en":"OpenXR passthrough camera layer for PSVR2 — mixed reality on PC","auto":true},
   {"repo":"ps5-payload-dev/linkdev","cat":"hen","zh":"让越狱主机在无法访问 PSN 时仍能和外设互联的载荷","en":"Link devices to jailbroken PS5s without access to the PSN network","auto":true},
-  {"repo":"ps5-payload-dev/bdj-ipv6-hen","cat":"hen","zh":"3.00–4.51 固件可用的 BD-J homebrew 启用器","en":"BD-J homebrew enabler for PS5s running firmware 3.00-4.51","auto":true}
+  {"repo":"ps5-payload-dev/bdj-ipv6-hen","cat":"hen","zh":"3.00–4.51 固件可用的 BD-J homebrew 启用器","en":"BD-J homebrew enabler for PS5s running firmware 3.00-4.51","auto":true},
+  {"repo":"NookieAI/kura","cat":"store","zh":"扫描、识别、整理并传输 PS1–PS5 与 Vita 游戏库，自带一个管安装、金手指、存档与风扇的 PS5 载荷"}
  ]
 }

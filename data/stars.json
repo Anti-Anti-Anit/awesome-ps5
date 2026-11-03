@@ -1,13 +1,13 @@
 {
   "boykopovar/AnyPS5": {
-    "stars": 50814,
+    "stars": 50828,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
     "synced": "2026-11-03"
   },
   "KytyPS5/KytyPS5": {
-    "stars": 10543,
+    "stars": 10546,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "PlayStation 5 translation layer for Windows, Linux and macOS",
@@ -28,7 +28,7 @@
     "synced": "2026-11-03"
   },
   "Jetsku/KytyPS5": {
-    "stars": 559,
+    "stars": 560,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
@@ -91,7 +91,7 @@
     "synced": "2026-11-03"
   },
   "mihawk-99/PS5_RetroArch": {
-    "stars": 424,
+    "stars": 423,
     "archived": false,
     "pushed": "2026-10-19",
     "desc": "🎮 RetroArch Homebrew for the PS5 that supports 35 cores & 44 systems.",
@@ -210,7 +210,7 @@
     "synced": "2026-11-03"
   },
   "Gezine/Y2JB": {
-    "stars": 1653,
+    "stars": 1655,
     "archived": false,
     "pushed": "2026-08-02",
     "desc": "Y2JB is userland code execution using PS5 Youtube app",
@@ -434,14 +434,14 @@
     "synced": "2026-11-03"
   },
   "itsPLK/ps5-webkit-autoloader": {
-    "stars": 1342,
+    "stars": 1344,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "An automated payload loader for exploited PS5 consoles",
     "synced": "2026-11-03"
   },
   "EchoStretch/kstuff-lite": {
-    "stars": 880,
+    "stars": 882,
     "archived": false,
     "pushed": "2026-10-20",
     "desc": "",
@@ -497,7 +497,7 @@
     "synced": "2026-11-03"
   },
   "ps5-payload-dev/ftpsrv": {
-    "stars": 204,
+    "stars": 205,
     "archived": false,
     "pushed": "2026-10-20",
     "desc": "An FTP server for jailbroken PS4s and PS5s",
@@ -658,7 +658,7 @@
     "synced": "2026-11-03"
   },
   "thanhsondev/PSVIETHOA-FPKG-Builder": {
-    "stars": 151,
+    "stars": 152,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "",
@@ -756,7 +756,7 @@
     "synced": "2026-11-03"
   },
   "phantomptr/ps5upload": {
-    "stars": 1021,
+    "stars": 1022,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
@@ -791,7 +791,7 @@
     "synced": "2026-11-03"
   },
   "saawant12/orbit-store-ps5": {
-    "stars": 1319,
+    "stars": 1320,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A modern PS5 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.",
@@ -812,7 +812,7 @@
     "synced": "2026-11-03"
   },
   "notmaj0r/ProsperoMgr": {
-    "stars": 291,
+    "stars": 292,
     "archived": false,
     "pushed": "2026-10-27",
     "desc": "All-In-One manager for your PS5!",
@@ -1092,7 +1092,7 @@
     "synced": "2026-11-03"
   },
   "mihawk-99/PS5_MihawkOS": {
-    "stars": 358,
+    "stars": 359,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A Windows-inspired PS5 homebrew OS bringing 32-bit and 64-bit Windows gaming to console hardware through a custom Wine/Proton compatibility stack and native Vulkan graphics.",
@@ -1113,7 +1113,7 @@
     "synced": "2026-11-03"
   },
   "VivaLaVent/ps5-bazzite-deck": {
-    "stars": 439,
+    "stars": 440,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Bazzite Deck (Steam Gaming Mode) images for the PS5 with working Game Mode, VCN and Wi-Fi",
@@ -1141,7 +1141,7 @@
     "synced": "2026-11-03"
   },
   "chiaki-ng/chiaki-ng": {
-    "stars": 2945,
+    "stars": 2946,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Next-Generation of Chiaki (the open-source remote play client for PlayStation)",
@@ -1155,7 +1155,7 @@
     "synced": "2026-11-03"
   },
   "chiaki-ng/akira": {
-    "stars": 245,
+    "stars": 244,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Akira is a hombrew GUI that uses chiaki-ng for the Nintendo Switch for PS Remote Play.",
@@ -1358,7 +1358,7 @@
     "synced": "2026-11-03"
   },
   "awalol/DS5Dongle": {
-    "stars": 3009,
+    "stars": 3010,
     "archived": false,
     "pushed": "2026-10-28",
     "desc": "Turn your Pico 2 W into a DualSense 5 dongle.",
@@ -1610,7 +1610,7 @@
     "synced": "2026-11-03"
   },
   "ZiZc3/LiveShell": {
-    "stars": 197,
+    "stars": 198,
     "archived": false,
     "pushed": "2026-10-26",
     "desc": "Animated backgrounds for PS5 home screen.",
@@ -1715,7 +1715,7 @@
     "synced": "2026-11-03"
   },
   "leolobato/playden-ps5": {
-    "stars": 974,
+    "stars": 975,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Play your Steam library's Windows games on a jailbroken PS5.",
@@ -1724,7 +1724,7 @@
   "ReynArts/ApexSenseBridge": {
     "stars": 239,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Bring native PS5 DualSense adaptive triggers, haptics & touchpad features to Flydigi APEX 4, APEX 5 & APEX 6 Pro on Windows. 215+ games, Standalone + Playnite.",
     "synced": "2026-11-03"
   },
@@ -1813,7 +1813,7 @@
     "synced": "2026-11-03"
   },
   "jamesst20/ps5-y2jb-installer": {
-    "stars": 100,
+    "stars": 101,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "Y2JB Installer for PS5",
@@ -1834,7 +1834,7 @@
     "synced": "2026-11-03"
   },
   "Swordpdf/ProsperoEden": {
-    "stars": 161,
+    "stars": 162,
     "archived": false,
     "pushed": "2026-10-18",
     "desc": "Experimental Eden port for PS5",
@@ -2286,6 +2286,13 @@
     "archived": false,
     "pushed": "2026-05-11",
     "desc": "A BD-J homebrew enabler for PS5s running firmwares 3.00-4.51",
+    "synced": "2026-11-03"
+  },
+  "NookieAI/kura": {
+    "stars": 87,
+    "archived": false,
+    "pushed": "2026-10-28",
+    "desc": "Scan, identify, organize, and transfer your PS1-PS5 & Vita game library (Windows, macOS, Linux), with a bundled PS5 payload for installs, cheats, saves, and fan control",
     "synced": "2026-11-03"
   }
 }
