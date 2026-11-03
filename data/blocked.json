@@ -1,24 +1,84 @@
 {
- "blocked": [
-  {
-   "repo": "Coder787-source/KytyPlus",
-   "why": "KytyPS5 的换皮 fork，无独立维护价值"
-  },
-  {
-   "repo": "Supermedo/KytyPS5-SuperMedo",
-   "why": "KytyPS5 的换皮 fork，无独立维护价值"
-  },
-  {
-   "repo": "craze1pirate/craziiEmu",
-   "why": "宣称可运行商业 PS5 游戏，疑似引流 / 恶意仓库"
-  },
-  {
-   "repo": "LittleBitUA/DownpourRecomp",
-   "why": "Xbox 360 游戏的 PC 重编译，与 PS5 无关"
-  },
-  {
-   "repo": "joker-zone/LEA-GAMES",
-   "why": "描述单薄的游戏合集仓库，疑似盗版引流"
-  }
- ]
+  "blocked": [
+    {
+      "repo": "Coder787-source/KytyPlus",
+      "why": "KytyPS5 的换皮 fork，无独立维护价值"
+    },
+    {
+      "repo": "Supermedo/KytyPS5-SuperMedo",
+      "why": "KytyPS5 的换皮 fork，无独立维护价值"
+    },
+    {
+      "repo": "craze1pirate/craziiEmu",
+      "why": "宣称可运行商业 PS5 游戏，疑似引流 / 恶意仓库"
+    },
+    {
+      "repo": "LittleBitUA/DownpourRecomp",
+      "why": "Xbox 360 游戏的 PC 重编译，与 PS5 无关"
+    },
+    {
+      "repo": "joker-zone/LEA-GAMES",
+      "why": "描述单薄的游戏合集仓库，疑似盗版引流"
+    },
+    {
+      "repo": "niakw/ProsperoEden-Encore",
+      "why": "关键词堆砌的 ProsperoEden 仿冒移植，成立 4 天冲 79★，话题挂满 eden/switch"
+    },
+    {
+      "repo": "heydemoura/EglantinePS5",
+      "why": "成立 3 天的 Eglantine 移植，作者无 PS5 场景履历，星数增长异常"
+    },
+    {
+      "repo": "prathviindusanalytics-netizen/Hollow-Viewer",
+      "why": "「2026 作弊文件管理器」式引流仓库，无源码可验证"
+    },
+    {
+      "repo": "dev-Ali2008/onRps4-Android",
+      "why": "描述只有「PS4 & PS5 emulator Android」，无话题与实现细节，星数增长异常"
+    },
+    {
+      "repo": "oneshot-agent/oneshot-gtm",
+      "why": "GTM 营销工具，与 PS5 无关"
+    },
+    {
+      "repo": "mikeroyal/Asus-ROG-Ally-Guide",
+      "why": "ROG Ally 掌机指南，与 PS5 无关"
+    },
+    {
+      "repo": "bwRavencl/ControllerBuddy",
+      "why": "飞行模拟手柄映射工具，通篇未提 PS5"
+    },
+    {
+      "repo": "RiddleTime/Race-Element",
+      "why": "模拟赛车付费方案站点，与 PS5 无关"
+    },
+    {
+      "repo": "xsyetopz/OpenJoystickDriver",
+      "why": "macOS 虚拟手柄驱动，与 PS5 无关"
+    },
+    {
+      "repo": "MarkBrezina/Ctrl-Alt-DefeatTheMarket",
+      "why": "IMC Prosperity 量化比赛指南，「prosperity」撞词"
+    },
+    {
+      "repo": "chrispyroberts/imc-prosperity-4",
+      "why": "IMC Prosperity 比赛工具，「prosperity」撞词"
+    },
+    {
+      "repo": "Mister-iks/pcybox-orbis",
+      "why": "网络流量可视化面板，「Orbis」撞词"
+    },
+    {
+      "repo": "OrbisWeb3/orbis-sdk",
+      "why": "OrbisWeb3 去中心化消息 SDK，「Orbis」撞词"
+    },
+    {
+      "repo": "idc/uplift",
+      "why": "2017–2019 年的 PS4（Orbis）可执行文件 Windows 运行层，与 PS5 无关且早已停更"
+    },
+    {
+      "repo": "axxx503/PS5-Ultimate-Home-Console-Guide",
+      "why": "教程堆砌型仓库：26 天 51★ 却无 fork 与 issue，语言标记为 Python，无社区使用痕迹"
+    }
+  ]
 }

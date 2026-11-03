@@ -1,15 +1,15 @@
 {
   "boykopovar/AnyPS5": {
-    "stars": 50743,
+    "stars": 50783,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
     "synced": "2026-11-03"
   },
   "KytyPS5/KytyPS5": {
-    "stars": 10524,
+    "stars": 10536,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "PlayStation 5 translation layer for Windows, Linux and macOS",
     "synced": "2026-11-03"
   },
@@ -28,7 +28,7 @@
     "synced": "2026-11-03"
   },
   "Jetsku/KytyPS5": {
-    "stars": 556,
+    "stars": 558,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
@@ -63,7 +63,7 @@
     "synced": "2026-11-03"
   },
   "aarvsn/Ryty": {
-    "stars": 128,
+    "stars": 129,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "Tool for porting PlayStation 4 & 5 executables to Windows, MacOS and Linux",
@@ -84,7 +84,7 @@
     "synced": "2026-11-03"
   },
   "Swordpdf/PS5SX2": {
-    "stars": 1619,
+    "stars": 1620,
     "archived": false,
     "pushed": "2026-10-30",
     "desc": "A port of PCSX2 for PS5",
@@ -98,9 +98,9 @@
     "synced": "2026-11-03"
   },
   "premohq/PS5-ECAM": {
-    "stars": 433,
+    "stars": 434,
     "archived": false,
-    "pushed": "2026-10-31",
+    "pushed": "2026-11-03",
     "desc": "Wii U, 3DS, DS, and Switch emulation for PS5 homebrew (Cemu + Azahar + Melon DS + Eden)",
     "synced": "2026-11-03"
   },
@@ -119,7 +119,7 @@
     "synced": "2026-11-03"
   },
   "holdmysocks/mcla-recomp": {
-    "stars": 229,
+    "stars": 228,
     "archived": false,
     "pushed": "2026-10-30",
     "desc": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
@@ -175,7 +175,7 @@
     "synced": "2026-11-03"
   },
   "elripalda/gta4-ps5": {
-    "stars": 79,
+    "stars": 80,
     "archived": false,
     "pushed": "2026-10-25",
     "desc": "GTA IV, The Lost and Damned and The Ballad of Gay Tony running natively on a jailbroken PS5. Built on Liberty Recompiled by OZORDI.",
@@ -203,21 +203,21 @@
     "synced": "2026-11-03"
   },
   "ntfargo/Relapse-Exploit": {
-    "stars": 2642,
+    "stars": 2644,
     "archived": false,
     "pushed": "2026-09-30",
     "desc": "Exploit chain for PS5 7.00 - 13.60",
     "synced": "2026-11-03"
   },
   "Gezine/Y2JB": {
-    "stars": 1652,
+    "stars": 1653,
     "archived": false,
     "pushed": "2026-08-02",
     "desc": "Y2JB is userland code execution using PS5 Youtube app",
     "synced": "2026-11-03"
   },
   "Al-Azif/ps4-exploit-host": {
-    "stars": 1219,
+    "stars": 1220,
     "archived": false,
     "pushed": "2024-01-08",
     "desc": "Easy Exploit Hosting",
@@ -266,7 +266,7 @@
     "synced": "2026-11-03"
   },
   "ZigZagBoi1/PS5-14.10-Research": {
-    "stars": 427,
+    "stars": 428,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "Open PS5 firmware 14.10 research: Lua userland experiments, syscall and attack-surface analysis. Kernel read/write and a complete exploit are not demonstrated.",
@@ -329,7 +329,7 @@
     "synced": "2026-11-03"
   },
   "TheWizWikii/TheWizWikii.github.io": {
-    "stars": 169,
+    "stars": 170,
     "archived": false,
     "pushed": "2026-10-26",
     "desc": "Exploits PS3, PS4 & PS5",
@@ -350,7 +350,7 @@
     "synced": "2026-11-03"
   },
   "jordyidk/slopkit": {
-    "stars": 144,
+    "stars": 145,
     "archived": false,
     "pushed": "2026-08-13",
     "desc": "Jailbreak any PS5 console from webkit on firmwares 9.00-12.00",
@@ -371,7 +371,7 @@
     "synced": "2026-11-03"
   },
   "drakmor/nanoDNS": {
-    "stars": 517,
+    "stars": 518,
     "archived": false,
     "pushed": "2026-10-12",
     "desc": "Playstation 4/5 DNS proxy server",
@@ -434,21 +434,21 @@
     "synced": "2026-11-03"
   },
   "itsPLK/ps5-webkit-autoloader": {
-    "stars": 1339,
+    "stars": 1341,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "An automated payload loader for exploited PS5 consoles",
     "synced": "2026-11-03"
   },
   "EchoStretch/kstuff-lite": {
-    "stars": 876,
+    "stars": 879,
     "archived": false,
     "pushed": "2026-10-20",
     "desc": "",
     "synced": "2026-11-03"
   },
   "etaHEN/etaHEN": {
-    "stars": 829,
+    "stars": 830,
     "archived": false,
     "pushed": "2026-05-04",
     "desc": "AIO HEN payload",
@@ -506,12 +506,12 @@
   "itsPLK/ps5-payloads-mirror": {
     "stars": 190,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "",
     "synced": "2026-11-03"
   },
   "ps5-payload-dev/elfldr": {
-    "stars": 155,
+    "stars": 154,
     "archived": false,
     "pushed": "2026-10-21",
     "desc": "An ELF loader for jailbroken PS5s that accepts payloads on port 9021",
@@ -609,7 +609,7 @@
     "synced": "2026-11-03"
   },
   "SvenGDK/PS-Multi-Tools": {
-    "stars": 419,
+    "stars": 420,
     "archived": false,
     "pushed": "2026-05-30",
     "desc": "Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP & PS Vita, containing downloads for homebrew, firmwares, payloads & more.",
@@ -632,7 +632,7 @@
   "kerrdec97/ps5-exfat-builder": {
     "stars": 269,
     "archived": false,
-    "pushed": "2026-07-05",
+    "pushed": "2026-11-03",
     "desc": "",
     "synced": "2026-11-03"
   },
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "PSBrew/MkPFS": {
-    "stars": 191,
+    "stars": 192,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "Create and Manage Unsigned PFS (Playstation File System) image files with file compression and checksum support.",
@@ -658,14 +658,14 @@
     "synced": "2026-11-03"
   },
   "thanhsondev/PSVIETHOA-FPKG-Builder": {
-    "stars": 148,
+    "stars": 151,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "",
     "synced": "2026-11-03"
   },
   "AphelionWasTaken/PySN": {
-    "stars": 138,
+    "stars": 139,
     "archived": false,
     "pushed": "2026-09-13",
     "desc": "Download manager for game update pkgs for the PlayStation 3, PlayStation 4, and PlayStation Vita and firmware for the PS3, PS4, PS5, and Vita",
@@ -756,7 +756,7 @@
     "synced": "2026-11-03"
   },
   "phantomptr/ps5upload": {
-    "stars": 1016,
+    "stars": 1018,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
@@ -777,7 +777,7 @@
     "synced": "2026-11-03"
   },
   "darkxex/ProsperoStore": {
-    "stars": 482,
+    "stars": 483,
     "archived": false,
     "pushed": "2026-10-29",
     "desc": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
@@ -791,7 +791,7 @@
     "synced": "2026-11-03"
   },
   "saawant12/orbit-store-ps5": {
-    "stars": 1315,
+    "stars": 1318,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A modern PS5 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.",
@@ -805,7 +805,7 @@
     "synced": "2026-11-03"
   },
   "deox1111/ps5-library": {
-    "stars": 305,
+    "stars": 306,
     "archived": false,
     "pushed": "2026-10-25",
     "desc": "Game library for jailbroken PS5: pick a game, it downloads, installs and appears on your home screen.",
@@ -826,7 +826,7 @@
     "synced": "2026-11-03"
   },
   "owendswang/ps5-web-file-manager": {
-    "stars": 283,
+    "stars": 284,
     "archived": false,
     "pushed": "2026-10-29",
     "desc": "A file manager for PS5 with a web UI.",
@@ -840,7 +840,7 @@
     "synced": "2026-11-03"
   },
   "JVK3R/JobeesLair": {
-    "stars": 226,
+    "stars": 228,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Standalone, content-neutral PS5 homebrew indexer and media framework. Proudly built alongside AI by JVK3R.",
@@ -854,7 +854,7 @@
     "synced": "2026-11-03"
   },
   "Loopayeh/pkg-sender": {
-    "stars": 188,
+    "stars": 189,
     "archived": false,
     "pushed": "2026-10-05",
     "desc": "PKG Sender — install PS4/PS5 packages over LAN. Pick games on PC, auto-find the console, queue and install. No USB, no manual IP.",
@@ -917,9 +917,9 @@
     "synced": "2026-11-03"
   },
   "quer3q/ps5-dump-forge": {
-    "stars": 152,
+    "stars": 153,
     "archived": false,
-    "pushed": "2026-11-01",
+    "pushed": "2026-11-03",
     "desc": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
     "synced": "2026-11-03"
   },
@@ -931,7 +931,7 @@
     "synced": "2026-11-03"
   },
   "s0liton/RommPS": {
-    "stars": 105,
+    "stars": 106,
     "archived": false,
     "pushed": "2026-10-30",
     "desc": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
@@ -987,7 +987,7 @@
     "synced": "2026-11-03"
   },
   "illusionyy/PS-Game-Patch": {
-    "stars": 411,
+    "stars": 412,
     "archived": false,
     "pushed": "2026-10-23",
     "desc": "Custom Game Patches for PlayStation 4 and PlayStation 5 Games",
@@ -1008,14 +1008,14 @@
     "synced": "2026-11-03"
   },
   "notmaj0r/CheatRunner": {
-    "stars": 283,
+    "stars": 284,
     "archived": false,
     "pushed": "2026-10-26",
     "desc": "Web-Based Cheat Trainer for PS5!",
     "synced": "2026-11-03"
   },
   "knutwurst/ps5-patchdl": {
-    "stars": 213,
+    "stars": 214,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
@@ -1078,7 +1078,7 @@
     "synced": "2026-11-03"
   },
   "ps5-linux/ps5-linux-loader": {
-    "stars": 510,
+    "stars": 513,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Linux payload implementing HV exploits to run a custom bootloader",
@@ -1092,14 +1092,14 @@
     "synced": "2026-11-03"
   },
   "mihawk-99/PS5_MihawkOS": {
-    "stars": 356,
+    "stars": 357,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A Windows-inspired PS5 homebrew OS bringing 32-bit and 64-bit Windows gaming to console hardware through a custom Wine/Proton compatibility stack and native Vulkan graphics.",
     "synced": "2026-11-03"
   },
   "soniciso1/ps5-linux-loader": {
-    "stars": 296,
+    "stars": 297,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Run Linux on PS5 - with 13.60 support including PS5 Pro (fork of ps5-linux/ps5-linux-loader)",
@@ -1113,7 +1113,7 @@
     "synced": "2026-11-03"
   },
   "VivaLaVent/ps5-bazzite-deck": {
-    "stars": 430,
+    "stars": 437,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Bazzite Deck (Steam Gaming Mode) images for the PS5 with working Game Mode, VCN and Wi-Fi",
@@ -1129,26 +1129,26 @@
   "ps5-linux/ps5-linux-image": {
     "stars": 107,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Linux image builder",
     "synced": "2026-11-03"
   },
   "ps5-linux/ps5-linux-patches": {
     "stars": 56,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Linux patches and configuration to run on PS5",
     "synced": "2026-11-03"
   },
   "chiaki-ng/chiaki-ng": {
-    "stars": 2943,
+    "stars": 2944,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Next-Generation of Chiaki (the open-source remote play client for PlayStation)",
     "synced": "2026-11-03"
   },
   "Geocld/PeaSyo": {
-    "stars": 386,
+    "stars": 387,
     "archived": false,
     "pushed": "2026-09-15",
     "desc": "Android next generation open-source remote play client for PlayStation.",
@@ -1213,7 +1213,7 @@
   "cy33hc/ps5-ezremote-client": {
     "stars": 80,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "",
     "synced": "2026-11-03"
   },
@@ -1253,7 +1253,7 @@
     "synced": "2026-11-03"
   },
   "FunkeyFlo/ps5-mqtt": {
-    "stars": 591,
+    "stars": 592,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "Integrate your PlayStation 5 with Home Assistant",
@@ -1288,9 +1288,9 @@
     "synced": "2026-11-03"
   },
   "RavelloH/PSGameSpider": {
-    "stars": 72,
+    "stars": 73,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "自动爬取所有PlayStationStore中的所有游戏信息，包括封面、描述、价格、评分等，生成网页并索引 # # # Automatically crawl all game infos in all playstationstore, automatically generate web pages and index them",
     "synced": "2026-11-03"
   },
@@ -1365,7 +1365,7 @@
     "synced": "2026-11-03"
   },
   "JibbSmart/JoyShockMapper": {
-    "stars": 875,
+    "stars": 876,
     "archived": false,
     "pushed": "2024-06-25",
     "desc": "A tool for PC gamers to play games with DualShock 4, DualSense, JoyCon, and Switch Pro Controllers. Gyro aiming, flick stick.",
@@ -1428,7 +1428,7 @@
     "synced": "2026-11-03"
   },
   "sqlCRT/ds5dongle-bl618-opensource": {
-    "stars": 227,
+    "stars": 228,
     "archived": false,
     "pushed": "2026-10-23",
     "desc": "A full-featured wireless adapter for Sony DualSense controller based on BL616/BL618.  基于 BL616/BL618 的索尼 DualSense 手柄全功能无线适配器",
@@ -1668,7 +1668,7 @@
   "quatrixone/ProsperoAI": {
     "stars": 68,
     "archived": false,
-    "pushed": "2026-10-30",
+    "pushed": "2026-11-03",
     "desc": "A simple LLM-based chat app that runs on the PS5 GPU",
     "synced": "2026-11-03"
   },
@@ -1715,7 +1715,7 @@
     "synced": "2026-11-03"
   },
   "leolobato/playden-ps5": {
-    "stars": 969,
+    "stars": 973,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Play your Steam library's Windows games on a jailbroken PS5.",
@@ -1813,7 +1813,7 @@
     "synced": "2026-11-03"
   },
   "jamesst20/ps5-y2jb-installer": {
-    "stars": 98,
+    "stars": 99,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "Y2JB Installer for PS5",
@@ -1833,53 +1833,25 @@
     "desc": "Small PS5 payload for switching the ShellUI system language.",
     "synced": "2026-11-03"
   },
-  "niakw/ProsperoEden-Encore": {
-    "stars": 79,
-    "archived": false,
-    "pushed": "2026-11-03",
-    "desc": "ProsperoEden Encore Switch 1 + 2 EXPERIMENT emulator fork for PS5 FW 13.60: NSP, XCI, NSZ, XCZ, ExeFS, NRO, NSO, NCA, NAX, KIP; LZ4, ZBIC, zstd. Audited Eden/OpenGL fixes, stable per-core JIT, DualSense TV-first UI, per-game profiles, unified storage, Safe Launch, diagnostics & hardened releases. https://github.com/niakw/ProsperoEden-Encore#encore",
-    "synced": "2026-11-03"
-  },
-  "bornaradusin/PC5": {
-    "stars": 111,
-    "archived": false,
-    "pushed": "2026-11-02",
-    "desc": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-    "synced": "2026-11-03"
-  },
   "Swordpdf/ProsperoEden": {
-    "stars": 158,
+    "stars": 161,
     "archived": false,
     "pushed": "2026-10-18",
     "desc": "Experimental Eden port for PS5",
     "synced": "2026-11-03"
   },
-  "desstannsoftware/ps5-pkg-folderizer": {
-    "stars": 51,
+  "DarknessFX/UEPlaystationGamepad": {
+    "stars": 85,
     "archived": false,
-    "pushed": "2026-11-02",
-    "desc": "PS5 homebrew: converts PS5 and PS4 debug .pkg files into ShadowMountPlus folders or images on the console. Downloads: desstannsoftware.com",
+    "pushed": "2026-06-19",
+    "desc": "Playstation Gamepads For Unreal Engine 5.8 using Raw Input and Enhanced Input. ",
     "synced": "2026-11-03"
   },
-  "heydemoura/EglantinePS5": {
-    "stars": 134,
+  "BnuuySolutions/PSVR2Toolkit": {
+    "stars": 812,
     "archived": false,
-    "pushed": "2026-11-03",
-    "desc": "VERY experimental Nintendo Switch 2 emulator port for PS5",
-    "synced": "2026-11-03"
-  },
-  "Wigglez-sudo/12.xx-linux-loader": {
-    "stars": 54,
-    "archived": false,
-    "pushed": "2026-11-02",
-    "desc": "Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 — Phat and Slim",
-    "synced": "2026-11-03"
-  },
-  "axxx503/PS5-Ultimate-Home-Console-Guide": {
-    "stars": 51,
-    "archived": false,
-    "pushed": "2026-10-19",
-    "desc": "A comprehensive PS5 homebrew and emulation guide covering jailbreak setup, USB storage, emulator installation, troubleshooting, and real-world tested solutions.",
+    "pushed": "2026-10-31",
+    "desc": "Unofficial modification for the official PlayStation VR2 driver/app, which aims to improve your PlayStation VR2 experience on PC.",
     "synced": "2026-11-03"
   }
 }

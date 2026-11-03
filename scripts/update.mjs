@@ -134,6 +134,7 @@ const text = {
       `More than ${MIN_STARS} stars and publicly accessible.`,
       'Projects that merely mention PS5 in their README (generic proxies, generic emulators, generic shopping bots) are excluded.',
       'Plain forks and rebrands of an already listed project are excluded unless they are clearly better maintained.',
+      'Besides keyword search, the collector scans the repositories of known PS5 scene authors and a community-maintained PS5 catalog; repositories younger than 30 days are held back until they look real, and no single author takes more than eight slots.',
       'Launch-era stock bots are kept in a separate section for historical reference.',
       'Entries marked 🆕 were harvested and classified automatically; a pull request correcting their section or wording is always welcome.'
     ],
@@ -168,6 +169,7 @@ const text = {
       `star 数 > ${MIN_STARS}，仓库公开可访问。`,
       '仅在 README 中顺带提到 PS5 的项目（通用代理工具、通用模拟器、通用购物机器人等）不收。',
       '同一项目的普通 fork 与换皮版不收，除非维护状况明显更好。',
+      '除关键词检索外，采集脚本还会扫 PS5 场景已知作者的仓库与社区维护的 PS5 目录；成立不满 30 天的仓库先观察一段时间，同一位作者在列表里最多占 8 条。',
       '抢购脚本保留在独立分区，仅作历史记录。',
       '标注 🆕 的条目由脚本自动采集并分类，欢迎提 PR 修正其分类与描述。'
     ],

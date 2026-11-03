@@ -142,7 +142,7 @@
  "EchoStretch/dump_installer": "Dump installer",
  "ItsBlurf/BFpilot": "Browser-based file manager",
  "holdmysocks/ps5-tailscale": "Tailscale on the console for remote access",
- "darkxex/ps5-homebrew-catalog": "Homebrew catalog data",
+ "darkxex/ps5-homebrew-catalog": "Community-maintained PS5 homebrew catalog: one JSON per title, with source repository and checksum",
  "heni0xyz/PS5Save": "USB save backup utility",
  "IRONB0SS/PSXhub": "Transfer retail PKG files over LAN",
 
