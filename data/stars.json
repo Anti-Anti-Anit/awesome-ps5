@@ -1,13 +1,13 @@
 {
   "boykopovar/AnyPS5": {
-    "stars": 50783,
+    "stars": 50784,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
     "synced": "2026-11-03"
   },
   "KytyPS5/KytyPS5": {
-    "stars": 10536,
+    "stars": 10535,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "PlayStation 5 translation layer for Windows, Linux and macOS",
@@ -1078,7 +1078,7 @@
     "synced": "2026-11-03"
   },
   "ps5-linux/ps5-linux-loader": {
-    "stars": 513,
+    "stars": 514,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Linux payload implementing HV exploits to run a custom bootloader",
@@ -1204,7 +1204,7 @@
     "synced": "2026-11-03"
   },
   "ywnico/vitaki-fork": {
-    "stars": 78,
+    "stars": 79,
     "archived": false,
     "pushed": "2026-02-20",
     "desc": "Fork of AAGaming's Chiaki Vita port (https://git.catvibers.me/aa/chiaki, https://github.com/AAGaming00)",
@@ -1715,7 +1715,7 @@
     "synced": "2026-11-03"
   },
   "leolobato/playden-ps5": {
-    "stars": 973,
+    "stars": 974,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Play your Steam library's Windows games on a jailbroken PS5.",
@@ -1771,7 +1771,7 @@
     "synced": "2026-11-03"
   },
   "HamzaYslmn/Forza-Horizon-DualSense-Python": {
-    "stars": 465,
+    "stars": 464,
     "archived": false,
     "pushed": "2026-06-20",
     "desc": "Forza Horizon DualSense Adaptive Triggers",
@@ -1852,6 +1852,13 @@
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "Unofficial modification for the official PlayStation VR2 driver/app, which aims to improve your PlayStation VR2 experience on PC.",
+    "synced": "2026-11-03"
+  },
+  "Nazky/Y2JB-WebUI": {
+    "stars": 64,
+    "archived": false,
+    "pushed": "2026-02-28",
+    "desc": "Localhost WebUI to manage Y2JB",
     "synced": "2026-11-03"
   }
 }

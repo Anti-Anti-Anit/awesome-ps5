@@ -281,6 +281,7 @@
   {"repo":"owendswang/ps5-syslang","cat":"hen","zh":"切换 ShellUI 系统语言的小型载荷，基于 ps5-payload-dev/sdk 与自带改动过的 elfldr","en":"Small PS5 payload that switches the ShellUI system language, built on ps5-payload-dev/sdk with a patched elfldr","auto":true},
   {"repo":"Swordpdf/ProsperoEden","cat":"onconsole","zh":"Eden（Switch 模拟器）的非官方 PS5 主机端移植，画面、音频、手柄与存档已跑通的早期 Alpha","en":"Unofficial PS5 homebrew port of the Eden emulator; video, audio, controller input and saves confirmed working in early alpha","auto":true},
   {"repo":"DarknessFX/UEPlaystationGamepad","cat":"dualsense","zh":"在 Unreal Engine 5 里用 Raw Input 与 Enhanced Input 接入 PlayStation 手柄的插件","en":"Unreal Engine 5 plugin that brings PlayStation gamepads to a project through Raw Input and Enhanced Input","auto":true},
-  {"repo":"BnuuySolutions/PSVR2Toolkit","cat":"hardware","zh":"改造官方 PSVR2 PC 驱动与应用的第三方工具，优化头显在 PC 上的使用体验","en":"Third-party toolkit that modifies the official PlayStation VR2 PC driver and app to improve the headset experience","auto":true}
+  {"repo":"BnuuySolutions/PSVR2Toolkit","cat":"hardware","zh":"改造官方 PSVR2 PC 驱动与应用的第三方工具，优化头显在 PC 上的使用体验","en":"Third-party toolkit that modifies the official PlayStation VR2 PC driver and app to improve the headset experience","auto":true},
+  {"repo":"Nazky/Y2JB-WebUI","cat":"exploit","zh":"Localhost WebUI to manage Y2JB","en":"Localhost WebUI to manage Y2JB","auto":true}
  ]
 }

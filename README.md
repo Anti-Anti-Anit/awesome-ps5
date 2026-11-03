@@ -2,14 +2,14 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Projects](https://img.shields.io/badge/projects-265-brightgreen)
-![Stars](https://img.shields.io/badge/stars-143215-yellow)
+![Projects](https://img.shields.io/badge/projects-266-brightgreen)
+![Stars](https://img.shields.io/badge/stars-143281-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the PlayStation 5 with **more than 50 stars** — jailbreak, homebrew, emulators, packaging tools, Linux, streaming and controller ecosystem.
 
-- **265** projects · **143,215** stars in total
-- Data synced on 2026-11-03 · 13 archived repositories (🪦) · 20 auto-collected entries (🆕)
+- **266** projects · **143,281** stars in total
+- Data synced on 2026-11-03 · 13 archived repositories (🪦) · 21 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
 ## Contents
@@ -36,8 +36,8 @@ Run PS5 titles on PC, or port PS5 executables to other platforms.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,783 | Automatically ports PS5 executables to Linux and Windows |
-| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,536 | PS5 translation layer for Windows, Linux and macOS |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,784 | Automatically ports PS5 executables to Linux and Windows |
+| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,535 | PS5 translation layer for Windows, Linux and macOS |
 | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,519 | Experimental PlayStation 5 emulator |
 | [InoriRus/Kyty](https://github.com/InoriRus/Kyty) | 3,243 | Original PS4 & PS5 emulator project |
 | [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 558 | KytyPS5 fork with merged shader and renderer fixes |
@@ -112,6 +112,7 @@ WebKit, kernel and hypervisor exploits, plus exploit hosts.
 | [soniciso1/ps5-hv-writeups](https://github.com/soniciso1/ps5-hv-writeups) | 82 | PS5 hypervisor research writeups |
 | [cragson/a53-code-exec](https://github.com/cragson/a53-code-exec) | 73 | Code execution PoC on a53, firmware 11.60 and below |
 | [jaigaresc/Poops-PS5-Java](https://github.com/jaigaresc/Poops-PS5-Java) | 71 | Java / BD-J implementation of the poops_ps5 UAF exploit |
+| [Nazky/Y2JB-WebUI](https://github.com/Nazky/Y2JB-WebUI) 🆕 | 64 | Localhost WebUI to manage Y2JB |
 | [edisnord/relapse-y2jb](https://github.com/edisnord/relapse-y2jb) | 63 | Relapse exploit ported to Y2JB |
 
 ### 🧩 HEN, Payloads & Runtime
@@ -244,7 +245,7 @@ Running Linux on PS5 and BC-250 (PS5 APU) projects.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | 513 | Linux payload using HV exploits to run a custom bootloader |
+| [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | 514 | Linux payload using HV exploits to run a custom bootloader |
 | [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 437 | Bazzite gaming mode images for PS5 |
 | [akandr/bc250](https://github.com/akandr/bc250) | 426 | Ollama + Vulkan inference on BC-250 |
 | [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 357 | Windows-inspired PS5 homebrew OS |
@@ -261,7 +262,7 @@ Remote play clients, broadcasts and remote control.
 | Project | Star | Description |
 | :--- | ---: | :--- |
 | [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) | 2,944 | Next-generation open-source PS Remote Play client |
-| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 973 | Play your Steam library's Windows games on a jailbroken PS5. |
+| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 974 | Play your Steam library's Windows games on a jailbroken PS5. |
 | [Geocld/PeaSyo](https://github.com/Geocld/PeaSyo) | 387 | Open-source remote play client for Android |
 | [chiaki-ng/akira](https://github.com/chiaki-ng/akira) | 245 | PS Remote Play GUI for Nintendo Switch |
 | [dhleong/playactor](https://github.com/dhleong/playactor) | 157 | Tools to interact with PlayStation devices |
@@ -271,7 +272,7 @@ Remote play clients, broadcasts and remote control.
 | [ForWard-Technologies-LLC/Pylux](https://github.com/ForWard-Technologies-LLC/Pylux) | 88 | Cross-platform PS4 / PS5 remote play client |
 | [Axixi2233/chiaki-android](https://github.com/Axixi2233/chiaki-android) | 81 | Chiaki fork for Android |
 | [cy33hc/ps5-ezremote-client](https://github.com/cy33hc/ps5-ezremote-client) | 80 | Simplified remote play client |
-| [ywnico/vitaki-fork](https://github.com/ywnico/vitaki-fork) | 78 | Chiaki fork for PS Vita |
+| [ywnico/vitaki-fork](https://github.com/ywnico/vitaki-fork) | 79 | Chiaki fork for PS Vita |
 | [Geocld/PeaSyo4Desk](https://github.com/Geocld/PeaSyo4Desk) | 71 | Desktop client of PeaSyo |
 | [thiagomiranda3/PlaystationMacro](https://github.com/thiagomiranda3/PlaystationMacro) | 68 | Remote play automation for PS4 and PS5 |
 | [ktnrg45/pyremoteplay](https://github.com/ktnrg45/pyremoteplay) 🪦 | 56 | Python API for PlayStation Remote Play |
@@ -318,7 +319,7 @@ Drivers, firmware, adaptive triggers and cross-platform tooling for the PS5 pad.
 | [Paliverse/DualSenseX](https://github.com/Paliverse/DualSenseX) 🆕 | 1,654 | Connect your DualSense Controller, use Adaptive Triggers, Emulate Xbox 360 or DualShock 4 through USB or Bluetooth on PC |
 | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | 876 | Map gamepads to mouse and keyboard with gyro support |
 | [daidr/dualsense-tester](https://github.com/daidr/dualsense-tester) | 588 | Test DualSense and Edge in the browser |
-| [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python) 🆕 | 465 | Forza Horizon DualSense Adaptive Triggers |
+| [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python) 🆕 | 464 | Forza Horizon DualSense Adaptive Triggers |
 | [nowrep/dualsensectl](https://github.com/nowrep/dualsensectl) | 452 | Linux tool for controlling the DualSense |
 | [WujekFoliarz/DualSenseY-v2](https://github.com/WujekFoliarz/DualSenseY-v2) | 449 | DualSense companion with adaptive triggers and Xbox emulation |
 | [Ohjurot/DualSense-Windows](https://github.com/Ohjurot/DualSense-Windows) | 445 | Windows API for the DualSense |

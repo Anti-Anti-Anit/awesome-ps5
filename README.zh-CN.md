@@ -2,14 +2,14 @@
 
 [English](README.md) · **简体中文**
 
-![Projects](https://img.shields.io/badge/projects-265-brightgreen)
-![Stars](https://img.shields.io/badge/stars-143215-yellow)
+![Projects](https://img.shields.io/badge/projects-266-brightgreen)
+![Stars](https://img.shields.io/badge/stars-143281-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 50** 的 PlayStation 5 相关项目，覆盖越狱、homebrew、模拟器、游戏包工具、Linux、串流与手柄生态。
 
-- 共 **265** 个项目，合计 **143,215** star
-- 数据同步于 2026-11-03，其中 13 个仓库已归档（🪦），20 条由脚本自动收录（🆕）
+- 共 **266** 个项目，合计 **143,281** star
+- 数据同步于 2026-11-03，其中 13 个仓库已归档（🪦），21 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
 ## 目录
@@ -36,8 +36,8 @@
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,783 | 自动把 PS5 可执行文件移植到 Linux / Windows |
-| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,536 | PS5 转译层，支持 Windows / Linux / macOS |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 50,784 | 自动把 PS5 可执行文件移植到 Linux / Windows |
+| [KytyPS5/KytyPS5](https://github.com/KytyPS5/KytyPS5) | 10,535 | PS5 转译层，支持 Windows / Linux / macOS |
 | [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,519 | 实验性 PS5 模拟器 |
 | [InoriRus/Kyty](https://github.com/InoriRus/Kyty) | 3,243 | PS4 / PS5 模拟器原版项目 |
 | [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | 558 | KytyPS5 分支，合并着色器与渲染修复 |
@@ -112,6 +112,7 @@ WebKit / 内核 / 虚拟机管理程序漏洞，以及漏洞托管服务。
 | [soniciso1/ps5-hv-writeups](https://github.com/soniciso1/ps5-hv-writeups) | 82 | PS5 hypervisor 研究笔记 |
 | [cragson/a53-code-exec](https://github.com/cragson/a53-code-exec) | 73 | ≤ 11.60 固件在 a53 上的代码执行 PoC |
 | [jaigaresc/Poops-PS5-Java](https://github.com/jaigaresc/Poops-PS5-Java) | 71 | poops_ps5 UAF 漏洞的 Java / BD-J 实现 |
+| [Nazky/Y2JB-WebUI](https://github.com/Nazky/Y2JB-WebUI) 🆕 | 64 | Localhost WebUI to manage Y2JB |
 | [edisnord/relapse-y2jb](https://github.com/edisnord/relapse-y2jb) | 63 | Relapse 移植到 Y2JB |
 
 ### 🧩 HEN、载荷与运行时
@@ -244,7 +245,7 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | 513 | 利用 HV 漏洞运行自定义引导的 Linux 载荷 |
+| [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | 514 | 利用 HV 漏洞运行自定义引导的 Linux 载荷 |
 | [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 437 | PS5 上的 Bazzite 游戏模式镜像 |
 | [akandr/bc250](https://github.com/akandr/bc250) | 426 | BC-250 上的 Ollama + Vulkan 推理配置 |
 | [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 357 | Windows 风格的 PS5 homebrew 系统 |
@@ -261,7 +262,7 @@ PS5 远程游玩客户端、推流与远程控制。
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
 | [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) | 2,944 | 新一代开源 PS Remote Play 客户端 |
-| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 973 | 在越狱 PS5 上串流 Steam 库里的 Windows 游戏 |
+| [leolobato/playden-ps5](https://github.com/leolobato/playden-ps5) 🆕 | 974 | 在越狱 PS5 上串流 Steam 库里的 Windows 游戏 |
 | [Geocld/PeaSyo](https://github.com/Geocld/PeaSyo) | 387 | Android 开源远程游玩客户端 |
 | [chiaki-ng/akira](https://github.com/chiaki-ng/akira) | 245 | Switch 上的 PS Remote Play 界面（基于 chiaki-ng） |
 | [dhleong/playactor](https://github.com/dhleong/playactor) | 157 | 与 PlayStation 设备交互的工具 |
@@ -271,7 +272,7 @@ PS5 远程游玩客户端、推流与远程控制。
 | [ForWard-Technologies-LLC/Pylux](https://github.com/ForWard-Technologies-LLC/Pylux) | 88 | 跨平台 PS4 / PS5 远程游玩客户端 |
 | [Axixi2233/chiaki-android](https://github.com/Axixi2233/chiaki-android) | 81 | Chiaki Android 分支 |
 | [cy33hc/ps5-ezremote-client](https://github.com/cy33hc/ps5-ezremote-client) | 80 | 简化的远程游玩客户端 |
-| [ywnico/vitaki-fork](https://github.com/ywnico/vitaki-fork) | 78 | Chiaki 的 PS Vita 分支 |
+| [ywnico/vitaki-fork](https://github.com/ywnico/vitaki-fork) | 79 | Chiaki 的 PS Vita 分支 |
 | [Geocld/PeaSyo4Desk](https://github.com/Geocld/PeaSyo4Desk) | 71 | PeaSyo 桌面客户端 |
 | [thiagomiranda3/PlaystationMacro](https://github.com/thiagomiranda3/PlaystationMacro) | 68 | PS4 / PS5 远程游玩自动化工具 |
 | [ktnrg45/pyremoteplay](https://github.com/ktnrg45/pyremoteplay) 🪦 | 56 | PlayStation Remote Play 的 Python API |
@@ -318,7 +319,7 @@ PS5 手柄的驱动、固件、自适应扳机与跨平台工具。
 | [Paliverse/DualSenseX](https://github.com/Paliverse/DualSenseX) 🆕 | 1,654 | PC 端连接 DualSense，启用自适应扳机并模拟 Xbox 360 / DualShock 4 手柄 |
 | [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) | 876 | 用手柄当鼠标键盘，支持 DualSense 体感 |
 | [daidr/dualsense-tester](https://github.com/daidr/dualsense-tester) | 588 | 浏览器里测试 DualSense / Edge |
-| [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python) 🆕 | 465 | 《极限竞速：地平线》系列的 DualSense 自适应扳机脚本 |
+| [HamzaYslmn/Forza-Horizon-DualSense-Python](https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python) 🆕 | 464 | 《极限竞速：地平线》系列的 DualSense 自适应扳机脚本 |
 | [nowrep/dualsensectl](https://github.com/nowrep/dualsensectl) | 452 | Linux 下的 DualSense 控制工具 |
 | [WujekFoliarz/DualSenseY-v2](https://github.com/WujekFoliarz/DualSenseY-v2) | 449 | DualSense 增强工具（自适应扳机 / 模拟 Xbox 手柄） |
 | [Ohjurot/DualSense-Windows](https://github.com/Ohjurot/DualSense-Windows) | 445 | DualSense 的 Windows API |
