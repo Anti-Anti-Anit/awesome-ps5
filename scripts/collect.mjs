@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 采集 GitHub 上 star > 50 的 PlayStation 5 相关项目，自动分类后合并进 data/projects.json。
+// 采集 GitHub 上与 PS5 相关、star 数超过 MIN_STARS 的项目，自动分类后合并进 data/projects.json。
 // 用法：node scripts/collect.mjs [--dry-run] [--lists-only]
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -134,7 +134,7 @@ const RIVAL = [
 // 只写别家主机、通篇不见 PS5 的项目（含策展列表与话题兜底进来的）
 const NEIGHBOR = /\bgodmode9\b|\bcitra\b|\bciaca\b|luma3ds|nintendontdog|psp homebrew|\bdsieware\b/i;
 
-// 已知作者与组织：按账号搜 star > 50 的仓库，捞关键词搜不到的 payload、工具与移植
+// 已知作者与组织：按账号搜过门槛的仓库，捞关键词搜不到的 payload、工具与移植
 const AUTHORS = [
   'ps5-payload-dev', 'EchoStretch', 'elripalda', 'Gezine', 'PS5Dev', 'drakmor', 'itsPLK', 'SvenGDK',
   'mihawk-99', 'ZiZc3', 'darkxex', 'soniciso1', 'zecoxao', 'kerrdec97', 'ps5-linux', 'aarvsn',
