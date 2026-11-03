@@ -79,6 +79,10 @@
     {
       "repo": "axxx503/PS5-Ultimate-Home-Console-Guide",
       "why": "教程堆砌型仓库：26 天 51★ 却无 fork 与 issue，语言标记为 Python，无社区使用痕迹"
+    },
+    {
+      "repo": "lpfoj/lsx4",
+      "why": "宣称「首个可在 Android / iOS 运行的 PS4/PS5 模拟器」，107 天 51★、4 fork、0 issue、292MB 纯二进制，典型引流仓库"
     }
   ]
 }

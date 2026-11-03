@@ -2,13 +2,13 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Projects](https://img.shields.io/badge/projects-266-brightgreen)
-![Stars](https://img.shields.io/badge/stars-143281-yellow)
+![Projects](https://img.shields.io/badge/projects-268-brightgreen)
+![Stars](https://img.shields.io/badge/stars-143443-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the PlayStation 5 with **more than 50 stars** — jailbreak, homebrew, emulators, packaging tools, Linux, streaming and controller ecosystem.
 
-- **266** projects · **143,281** stars in total
+- **268** projects · **143,443** stars in total
 - Data synced on 2026-11-03 · 13 archived repositories (🪦) · 21 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -112,7 +112,6 @@ WebKit, kernel and hypervisor exploits, plus exploit hosts.
 | [soniciso1/ps5-hv-writeups](https://github.com/soniciso1/ps5-hv-writeups) | 82 | PS5 hypervisor research writeups |
 | [cragson/a53-code-exec](https://github.com/cragson/a53-code-exec) | 73 | Code execution PoC on a53, firmware 11.60 and below |
 | [jaigaresc/Poops-PS5-Java](https://github.com/jaigaresc/Poops-PS5-Java) | 71 | Java / BD-J implementation of the poops_ps5 UAF exploit |
-| [Nazky/Y2JB-WebUI](https://github.com/Nazky/Y2JB-WebUI) 🆕 | 64 | Localhost WebUI to manage Y2JB |
 | [edisnord/relapse-y2jb](https://github.com/edisnord/relapse-y2jb) | 63 | Relapse exploit ported to Y2JB |
 
 ### 🧩 HEN, Payloads & Runtime
@@ -144,6 +143,7 @@ Payload loaders, kernel patches, SDKs and debuggers.
 | [lvndry/ps5-firmware-pin](https://github.com/lvndry/ps5-firmware-pin) | 78 | Pin the firmware version and block forced updates |
 | [buzzer-re/PS5_kldload](https://github.com/buzzer-re/PS5_kldload) | 73 | Kernel module loader inspired by FreeBSD kldload |
 | [ps5-payload-dev/fetchpkg](https://github.com/ps5-payload-dev/fetchpkg) | 70 | Fetch game updates referenced by a JSON manifest |
+| [Nazky/Y2JB-WebUI](https://github.com/Nazky/Y2JB-WebUI) 🆕 | 64 | Local web UI served on the console to manage Y2JB: payload upload and firing, auto-updates from GitHub Releases, DNS sinkholing against firmware updates, built-in FTP browser and auto-jailbreak |
 | [drakmor/pgo_stub](https://github.com/drakmor/pgo_stub) 🆕 | 60 | A lightweight replacement module for the PlayGo runtime library on PlayStation 5 |
 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang) 🆕 | 59 | Small PS5 payload that switches the ShellUI system language, built on ps5-payload-dev/sdk with a patched elfldr |
 | [Epinorr/y2jb-update-blocker](https://github.com/Epinorr/y2jb-update-blocker) 🆕 | 54 | PS5 payload that patches YouTube application metadata so the console stops auto-updating the app behind Y2JB |
@@ -210,6 +210,7 @@ Install games, manage files, download and back up.
 | [nexgen999/PS5-Repository-List](https://github.com/nexgen999/PS5-Repository-List) | 109 | List of PS5 repositories |
 | [manos555555/PS5-Suite](https://github.com/manos555555/PS5-Suite) | 107 | All-in-one suite: parallel transfer, mounting and saves |
 | [s0liton/RommPS](https://github.com/s0liton/RommPS) | 106 | RomM server client for jailbroken PS5 |
+| [NookieAI/PS4-Vault](https://github.com/NookieAI/PS4-Vault) | 100 | Electron app that scans, organises and wirelessly installs PKG files to a jailbroken PS4 or PS5 (GoldHEN / etaHEN) |
 | [nexgen999/PS5-Super-PLDMGR-Auto-Updater](https://github.com/nexgen999/PS5-Super-PLDMGR-Auto-Updater) | 99 | Auto-updater for PLDMGR |
 | [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 🆕 | 99 | Cross-platform (Windows / macOS / Linux / Android) helper that prepares a PS5 for Y2JB: installs YouTube, places download0.dat, activates a local account and blocks YouTube updates |
 | [EchoStretch/dump_installer](https://github.com/EchoStretch/dump_installer) | 93 | Dump installer |
@@ -249,7 +250,7 @@ Running Linux on PS5 and BC-250 (PS5 APU) projects.
 | [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 437 | Bazzite gaming mode images for PS5 |
 | [akandr/bc250](https://github.com/akandr/bc250) | 426 | Ollama + Vulkan inference on BC-250 |
 | [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 357 | Windows-inspired PS5 homebrew OS |
-| [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) | 297 | Linux loader fork with 13.60 and PS5 Pro support |
+| [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) | 298 | Linux loader fork with 13.60 and PS5 Pro support |
 | [pLabs5/pLinux5-NG](https://github.com/pLabs5/pLinux5-NG) 🪦 | 196 | Linux for higher firmware (8.xx – 13.xx) |
 | [mihawk-99/PS5_Vulkan](https://github.com/mihawk-99/PS5_Vulkan) | 119 | Native Vulkan driver powered by Mesa / RADV |
 | [ps5-linux/ps5-linux-image](https://github.com/ps5-linux/ps5-linux-image) | 107 | Linux image builder |
@@ -353,6 +354,7 @@ Drivers, firmware, adaptive triggers and cross-platform tooling for the PS5 pad.
 | [kungaa/DS5-Linux-Bridge](https://github.com/kungaa/DS5-Linux-Bridge) | 68 | USB-to-Bluetooth bridge firmware for Raspberry Pi |
 | [Mutcholoko/Haptic-Feedback-Linux](https://github.com/Mutcholoko/Haptic-Feedback-Linux) 🪦 | 67 | Guide to DualSense haptics on Linux |
 | [LikeARealG/ETS2_PS5_DualSense](https://github.com/LikeARealG/ETS2_PS5_DualSense) 🆕 | 65 | Application that give the PS5 controller some life inside Euro Truck Simulator 2 |
+| [JibbSmart/GamepadMotionHelpers](https://github.com/JibbSmart/GamepadMotionHelpers) | 61 | Header-only sensor fusion and gyroscope calibration for DualShock 4 and DualSense, bring your own input library (e.g. SDL2) |
 | [MaximumFreak/dsz](https://github.com/MaximumFreak/dsz) | 59 | Fast native Windows companion for DualSense |
 | [CyberKomodo/CyberKomodo.DualSense](https://github.com/CyberKomodo/CyberKomodo.DualSense) 🆕 | 59 | DualSense controller integration for Unity with support for USB and Bluetooth. |
 | [nsfm/dualsense-ts](https://github.com/nsfm/dualsense-ts) | 58 | TypeScript interface for DualSense and Access |

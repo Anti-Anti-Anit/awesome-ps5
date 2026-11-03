@@ -1099,7 +1099,7 @@
     "synced": "2026-11-03"
   },
   "soniciso1/ps5-linux-loader": {
-    "stars": 297,
+    "stars": 298,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Run Linux on PS5 - with 13.60 support including PS5 Pro (fork of ps5-linux/ps5-linux-loader)",
@@ -1859,6 +1859,20 @@
     "archived": false,
     "pushed": "2026-02-28",
     "desc": "Localhost WebUI to manage Y2JB",
+    "synced": "2026-11-03"
+  },
+  "NookieAI/PS4-Vault": {
+    "stars": 100,
+    "archived": false,
+    "pushed": "2026-07-19",
+    "desc": "Electron app to scan, organize, and wirelessly install PS4 PKG game files to a jailbroken console via GoldHEN/etaHEN (Windows, macOS, Linux)",
+    "synced": "2026-11-03"
+  },
+  "JibbSmart/GamepadMotionHelpers": {
+    "stars": 61,
+    "archived": false,
+    "pushed": "2026-07-13",
+    "desc": "Lightweight header-only library for sensor fusion, gyro calibration, etc. BYO input library (eg SDL2).",
     "synced": "2026-11-03"
   }
 }

@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-![Projects](https://img.shields.io/badge/projects-266-brightgreen)
-![Stars](https://img.shields.io/badge/stars-143281-yellow)
+![Projects](https://img.shields.io/badge/projects-268-brightgreen)
+![Stars](https://img.shields.io/badge/stars-143443-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 50** 的 PlayStation 5 相关项目，覆盖越狱、homebrew、模拟器、游戏包工具、Linux、串流与手柄生态。
 
-- 共 **266** 个项目，合计 **143,281** star
+- 共 **268** 个项目，合计 **143,443** star
 - 数据同步于 2026-11-03，其中 13 个仓库已归档（🪦），21 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -112,7 +112,6 @@ WebKit / 内核 / 虚拟机管理程序漏洞，以及漏洞托管服务。
 | [soniciso1/ps5-hv-writeups](https://github.com/soniciso1/ps5-hv-writeups) | 82 | PS5 hypervisor 研究笔记 |
 | [cragson/a53-code-exec](https://github.com/cragson/a53-code-exec) | 73 | ≤ 11.60 固件在 a53 上的代码执行 PoC |
 | [jaigaresc/Poops-PS5-Java](https://github.com/jaigaresc/Poops-PS5-Java) | 71 | poops_ps5 UAF 漏洞的 Java / BD-J 实现 |
-| [Nazky/Y2JB-WebUI](https://github.com/Nazky/Y2JB-WebUI) 🆕 | 64 | Localhost WebUI to manage Y2JB |
 | [edisnord/relapse-y2jb](https://github.com/edisnord/relapse-y2jb) | 63 | Relapse 移植到 Y2JB |
 
 ### 🧩 HEN、载荷与运行时
@@ -144,6 +143,7 @@ WebKit / 内核 / 虚拟机管理程序漏洞，以及漏洞托管服务。
 | [lvndry/ps5-firmware-pin](https://github.com/lvndry/ps5-firmware-pin) | 78 | 锁定固件版本，阻止强制升级 |
 | [buzzer-re/PS5_kldload](https://github.com/buzzer-re/PS5_kldload) | 73 | 仿 FreeBSD kldload 的内核模块加载器 |
 | [ps5-payload-dev/fetchpkg](https://github.com/ps5-payload-dev/fetchpkg) | 70 | 按 manifest 抓取游戏更新包 |
+| [Nazky/Y2JB-WebUI](https://github.com/Nazky/Y2JB-WebUI) 🆕 | 64 | 主机上跑的本地管理网页：上传与投放载荷、跟 GitHub Releases 自动更新、DNS 黑洞挡系统更新、浏览器里直接管文件，还能设置自动越狱 |
 | [drakmor/pgo_stub](https://github.com/drakmor/pgo_stub) 🆕 | 60 | 替换 PS5 PlayGo 运行时库的轻量模块 |
 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang) 🆕 | 59 | 切换 ShellUI 系统语言的小型载荷，基于 ps5-payload-dev/sdk 与自带改动过的 elfldr |
 | [Epinorr/y2jb-update-blocker](https://github.com/Epinorr/y2jb-update-blocker) 🆕 | 54 | 改写 YouTube 应用元数据、阻止主机自动升级它的载荷，用来保住 Y2JB 的入口 |
@@ -210,6 +210,7 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 | [nexgen999/PS5-Repository-List](https://github.com/nexgen999/PS5-Repository-List) | 109 | PS5 软件仓库列表 |
 | [manos555555/PS5-Suite](https://github.com/manos555555/PS5-Suite) | 107 | 一体化管理套件：并行传输、挂载、存档 |
 | [s0liton/RommPS](https://github.com/s0liton/RommPS) | 106 | RomM 服务器客户端 |
+| [NookieAI/PS4-Vault](https://github.com/NookieAI/PS4-Vault) | 100 | 扫描、整理 PKG 游戏库并通过局域网装进越狱主机的桌面工具（GoldHEN / etaHEN，PS4 与 PS5） |
 | [nexgen999/PS5-Super-PLDMGR-Auto-Updater](https://github.com/nexgen999/PS5-Super-PLDMGR-Auto-Updater) | 99 | PLDMGR 自动更新工具 |
 | [jamesst20/ps5-y2jb-installer](https://github.com/jamesst20/ps5-y2jb-installer) 🆕 | 99 | 桌面 / 安卓端一键工具：装 YouTube、写入 download0.dat、离线激活本地账号并阻止更新，把主机调整成 Y2JB 需要的状态 |
 | [EchoStretch/dump_installer](https://github.com/EchoStretch/dump_installer) | 93 | dump 安装器 |
@@ -249,7 +250,7 @@ PKG、PFS、PUP、SELF 的解析、打包与压缩工具。
 | [VivaLaVent/ps5-bazzite-deck](https://github.com/VivaLaVent/ps5-bazzite-deck) | 437 | PS5 上的 Bazzite 游戏模式镜像 |
 | [akandr/bc250](https://github.com/akandr/bc250) | 426 | BC-250 上的 Ollama + Vulkan 推理配置 |
 | [mihawk-99/PS5_MihawkOS](https://github.com/mihawk-99/PS5_MihawkOS) | 357 | Windows 风格的 PS5 homebrew 系统 |
-| [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) | 297 | 支持 13.60 / PS5 Pro 的 Linux 引导分支 |
+| [soniciso1/ps5-linux-loader](https://github.com/soniciso1/ps5-linux-loader) | 298 | 支持 13.60 / PS5 Pro 的 Linux 引导分支 |
 | [pLabs5/pLinux5-NG](https://github.com/pLabs5/pLinux5-NG) 🪦 | 196 | 面向 8.xx – 13.xx 高版本固件的 Linux |
 | [mihawk-99/PS5_Vulkan](https://github.com/mihawk-99/PS5_Vulkan) | 119 | 基于 Mesa / RADV 的 PS5 原生 Vulkan 驱动 |
 | [ps5-linux/ps5-linux-image](https://github.com/ps5-linux/ps5-linux-image) | 107 | Linux 镜像构建器 |
@@ -353,6 +354,7 @@ PS5 手柄的驱动、固件、自适应扳机与跨平台工具。
 | [kungaa/DS5-Linux-Bridge](https://github.com/kungaa/DS5-Linux-Bridge) | 68 | Linux 上基于树莓派的 USB 转蓝牙桥 |
 | [Mutcholoko/Haptic-Feedback-Linux](https://github.com/Mutcholoko/Haptic-Feedback-Linux) 🪦 | 67 | Linux 下开启 DualSense 触觉反馈指南 |
 | [LikeARealG/ETS2_PS5_DualSense](https://github.com/LikeARealG/ETS2_PS5_DualSense) 🆕 | 65 | 让《欧洲卡车模拟 2》用上 PS5 手柄的触感反馈 |
+| [JibbSmart/GamepadMotionHelpers](https://github.com/JibbSmart/GamepadMotionHelpers) | 61 | 纯头文件的体感数据融合与陀螺仪校准库，适配 DualShock 4 / DualSense，输入后端自带（SDL2 等） |
 | [MaximumFreak/dsz](https://github.com/MaximumFreak/dsz) | 59 | Windows 上的 DualSense 轻量伴侣工具 |
 | [CyberKomodo/CyberKomodo.DualSense](https://github.com/CyberKomodo/CyberKomodo.DualSense) 🆕 | 59 | Unity 的 DualSense 手柄接入插件（USB 与蓝牙） |
 | [nsfm/dualsense-ts](https://github.com/nsfm/dualsense-ts) | 58 | DualSense / Access 的 TypeScript 接口 |

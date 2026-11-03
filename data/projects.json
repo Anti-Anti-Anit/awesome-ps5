@@ -282,6 +282,8 @@
   {"repo":"Swordpdf/ProsperoEden","cat":"onconsole","zh":"Eden（Switch 模拟器）的非官方 PS5 主机端移植，画面、音频、手柄与存档已跑通的早期 Alpha","en":"Unofficial PS5 homebrew port of the Eden emulator; video, audio, controller input and saves confirmed working in early alpha","auto":true},
   {"repo":"DarknessFX/UEPlaystationGamepad","cat":"dualsense","zh":"在 Unreal Engine 5 里用 Raw Input 与 Enhanced Input 接入 PlayStation 手柄的插件","en":"Unreal Engine 5 plugin that brings PlayStation gamepads to a project through Raw Input and Enhanced Input","auto":true},
   {"repo":"BnuuySolutions/PSVR2Toolkit","cat":"hardware","zh":"改造官方 PSVR2 PC 驱动与应用的第三方工具，优化头显在 PC 上的使用体验","en":"Third-party toolkit that modifies the official PlayStation VR2 PC driver and app to improve the headset experience","auto":true},
-  {"repo":"Nazky/Y2JB-WebUI","cat":"exploit","zh":"Localhost WebUI to manage Y2JB","en":"Localhost WebUI to manage Y2JB","auto":true}
+  {"repo":"Nazky/Y2JB-WebUI","cat":"hen","zh":"主机上跑的本地管理网页：上传与投放载荷、跟 GitHub Releases 自动更新、DNS 黑洞挡系统更新、浏览器里直接管文件，还能设置自动越狱","en":"Local web UI served on the console to manage Y2JB: payload upload and firing, auto-updates from GitHub Releases, DNS sinkholing against firmware updates, built-in FTP browser and auto-jailbreak","auto":true},
+  {"repo":"NookieAI/PS4-Vault","cat":"store","zh":"扫描、整理 PKG 游戏库并通过局域网装进越狱主机的桌面工具（GoldHEN / etaHEN，PS4 与 PS5）","en":"Electron app that scans, organises and wirelessly installs PKG files to a jailbroken PS4 or PS5 (GoldHEN / etaHEN)","auto":false},
+  {"repo":"JibbSmart/GamepadMotionHelpers","cat":"dualsense","zh":"纯头文件的体感数据融合与陀螺仪校准库，适配 DualShock 4 / DualSense，输入后端自带（SDL2 等）","en":"Header-only sensor fusion and gyroscope calibration for DualShock 4 and DualSense, bring your own input library (e.g. SDL2)","auto":false}
  ]
 }
