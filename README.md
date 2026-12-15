@@ -355,6 +355,8 @@ NOR flashing, UART, camera, devkit and console repair tools.
 | [unterschall/psvr2-linux-adapter](https://github.com/unterschall/psvr2-linux-adapter) 🆕 | 33 | PSVR2 adapter project for Linux |
 | [AdamChesters/psvr2passthrough](https://github.com/AdamChesters/psvr2passthrough) 🆕 | 33 | OpenXR passthrough camera layer for PSVR2 — mixed reality on PC |
 
+> **Windows Companion Tools:** [Keymorph](https://keymorph.app) — Windows app that enables native keyboard and mouse on PS5 without console modifications. Supports per-game sensitivity, button mapping, and dead zones.
+
 ### 🎛️ DualSense Controller
 
 Drivers, firmware, adaptive triggers and cross-platform tooling for the PS5 pad.
